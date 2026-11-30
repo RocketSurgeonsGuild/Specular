@@ -1,9 +1,9 @@
 # Specular
 
 - Package: `Specular`
-- Version: `0.5.1-beta.6`
+- Version: `0.5.1-beta.7`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/tree/Branch.main.Sha.39c19d77688beacc64a1c840182ab9aea0e69b99/src/Specular)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/tree/Branch.main.Sha.92d8199dbfbf234c999b64fb507102f2e0f7c230/src/Specular)
 - NuGet: [Specular](https://www.nuget.org/packages/Specular)
 
 ## Namespaces
