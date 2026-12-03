@@ -2,10 +2,10 @@
 
 - Kind: `class`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.1-beta.11`
+- Version: `0.5.1-beta.12`
 - Namespace: `Specular`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.8730dc6f39b3e108f16d21066c5a47b187e93e50/src/Specular/RegistrationLifetimeAttribute.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.01e499aa1234ad4d34662672bb2d40466ce18f64/src/Specular/RegistrationLifetimeAttribute.cs)
 - Inherits: `Attribute`
 
 Defines the lifetime that should be used service registrations created using the [ISpecularProvider](/Specular/api/specular/ispecularprovider.md)
