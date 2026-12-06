@@ -2,10 +2,10 @@
 
 - Kind: `interface`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.1-beta.16`
+- Version: `0.5.1-beta.17`
 - Namespace: `Specular.Abstractions`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.0f1c9d0f6f03959cb57af48ad7155e10a938a28a/src/Specular/Abstractions/ITypeFilter.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.d1bc54c94177e0beb9c6f60b2053ad73230cc8b1/src/Specular/Abstractions/ITypeFilter.cs)
 
 The Compiled Implementation Type Filter
 
