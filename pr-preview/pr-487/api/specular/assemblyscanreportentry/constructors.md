@@ -13,7 +13,7 @@ Identifies an assembly selected by an assembly scan expression.
 ## AssemblyScanReportEntry(string)
 
 - Name: `Constructor(string)`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-487-merge.Sha.c058a291708e4dfcd79f96427c8bfe1fc2887d8d/src/Specular/Diagnostics/ScanDiagnostics.cs#L16)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-487-merge.Sha.5b3df9bc49debda1bb1da1135d1fea00311d959f/src/Specular/Diagnostics/ScanDiagnostics.cs#L16)
 
 Identifies an assembly selected by an assembly scan expression.
 
