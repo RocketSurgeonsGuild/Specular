@@ -1,0 +1,23 @@
+# RegistrationLifetimeAttribute Properties
+
+- Package: [Specular](/Specular/pr-preview/pr-500/api/specular.md)
+- Type: [RegistrationLifetimeAttribute](/Specular/pr-preview/pr-500/api/specular/registrationlifetimeattribute.md)
+- Kind: `Properties`
+- Members: `1`
+
+Defines the lifetime that should be used service registrations created using the [ISpecularProvider](/Specular/pr-preview/pr-500/api/specular/ispecularprovider.md)
+
+<a id="lifetime"></a>
+
+## Lifetime
+
+- Name: `Lifetime`
+- Modifiers: `get`
+- Returns: `ServiceLifetime`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-500-merge.Sha.12b294498936908d1cd7cadaee13718f1181ad4b/src/Specular/RegistrationLifetimeAttribute.cs#L20)
+
+The lifetime
+
+```csharp
+public ServiceLifetime Lifetime { get; }
+```
