@@ -1,5 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
+        <!-- A sources package: it compiles no API of its own, so no PublicAPI/InternalAPI files. -->
+        <RocketSurgeryPublicApiAnalyzers>false</RocketSurgeryPublicApiAnalyzers>
         <TargetFramework>netstandard2.0</TargetFramework>
         <!-- A source-only package: the library's files compile into the consuming generator, so there is no assembly to ship. -->
         <IncludeBuildOutput>false</IncludeBuildOutput>
