@@ -4,4 +4,4 @@ Browse the C# API reference for every package this repository publishes.
 
 ## Packages
 
-- [Specular](/Specular/api/specular.md) -- v0.5.1-beta.21 - 44 types - 206 members - net10.0
+- [Specular](/Specular/api/specular.md) -- v0.5.1-beta.22 - 44 types - 206 members - net10.0
