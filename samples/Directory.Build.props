@@ -11,11 +11,10 @@
 
         <!--
             The samples are not part of the tracked public API surface (Principle III: src/Specular's surface stays the sole tracked
-            contract). Rocket.Surgery.Sdk gives sample projects no PublicAPI/InternalAPI tracking files and silences the public API
-            analyzer. It still registers AnalyzerReleases.*.md for analyzer projects, so the sample generator opts out of those here.
+            contract). Rocket.Surgery.Sdk gives sample projects no PublicAPI/InternalAPI or AnalyzerReleases tracking files and silences
+            the public API analyzer.
         -->
         <IsSampleProject>true</IsSampleProject>
-        <RocketSurgeryAnalyzerReleaseFiles>false</RocketSurgeryAnalyzerReleaseFiles>
 
         <!-- Samples are not consumed as libraries; no XML doc requirement. -->
         <GenerateDocumentationFile>false</GenerateDocumentationFile>

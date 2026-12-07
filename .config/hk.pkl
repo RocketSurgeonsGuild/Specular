@@ -2,7 +2,7 @@ amends "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Config.
 
 // The api-tracking step from Rocket.Surgery.Sdk: fills and ships the PublicAPI/InternalAPI.*.txt and AnalyzerReleases.*.md files.
 import
-  "package://github.com/RocketSurgeonsGuild/MSBuildSdk/releases/download/v2026.12.4/msbuildsdk@2026.12.4#/ApiTracking.pkl"
+  "package://github.com/RocketSurgeonsGuild/MSBuildSdk/releases/download/v2026.12.5/msbuildsdk@2026.12.5#/ApiTracking.pkl"
 import "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Builtins.pkl"
 import "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/builtins/test/helpers.pkl"
 
@@ -107,9 +107,7 @@ steps {
   ["large-files"] = Builtins.check_added_large_files
   ["dotnet-format"] = dotnetFormat
   // Builds the solution, so it runs alone; needs the api-tracking tool (mise) and GitVersion for analyzer projects.
-  // -m:1 until the next MSBuildSdk release: concurrent compilations of one project can write the same SARIF log, which api-tracking
-  // then fails to read.
-  ["api-tracking"] = ApiTracking.stepFor(new Step {}, "api-tracking", solution, List("-m:1"))
+  ["api-tracking"] = ApiTracking.stepFor(new Step {}, "api-tracking", solution, List())
   // YAML, Markdown and CSS/HTML only: biome formats JS/TS/JSON and tombi formats TOML. Style and ignores live in .oxfmtrc.json.
   ["oxfmt"] = (Builtins.oxfmt) {
     glob =
