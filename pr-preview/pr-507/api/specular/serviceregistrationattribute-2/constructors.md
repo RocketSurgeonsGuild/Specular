@@ -1,0 +1,36 @@
+# ServiceRegistrationAttribute<TService1, TService2> Constructors
+
+- Package: [Specular](/Specular/pr-preview/pr-507/api/specular.md)
+- Type: [ServiceRegistrationAttribute<TService1, TService2>](/Specular/pr-preview/pr-507/api/specular/serviceregistrationattribute-2.md)
+- Kind: `Constructors`
+- Members: `1`
+
+Attribute used to define the service registration of a given type
+
+<a id="constructor"></a>
+<a id="constructor-servicelifetime"></a>
+
+## ServiceRegistrationAttribute(ServiceLifetime)
+
+- Name: `Constructor(ServiceLifetime)`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-507-merge.Sha.20855cd62d64c3a7b02e3ec45aa64c6bf545f944/src/Specular/ServiceRegistrationAttribute.cs#L40)
+
+Attribute used to define the service registration of a given type
+
+```csharp
+public sealed class ServiceRegistrationAttribute<TService1, TService2>
+{
+    public ServiceRegistrationAttribute<TService1, ServiceRegistrationAttribute(ServiceLifetime lifetime)
+    {
+        // ...
+    }
+}
+```
+
+## Parameters
+
+- `lifetime` (`ServiceLifetime`)
+
+## Remarks
+
+Constructor to specify the lifetime
