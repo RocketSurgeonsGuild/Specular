@@ -1,6 +1,1 @@
 #nullable enable
-SpecularProvider
-SpecularScanReport
-SpecularScanReport.SpecularScanReport() -> void
-static SpecularProvider.Instance.get -> Specular.ISpecularProvider!
-~static SpecularScanReport.GetScanResults() -> Specular.Diagnostics.ScanResults
