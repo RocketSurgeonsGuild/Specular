@@ -2,10 +2,10 @@
 dotnet = [
   # The Uno sample's WebAssembly head (net11.0-browserwasm) needs wasm-tools. Runs when mise installs this SDK; on a machine
   # that already has it: dotnet workload install wasm-tools
-  { version = "11.0.100", postinstall = "dotnet workload install wasm-tools" },
-  { version = "10.0.15", runtime = "dotnet" },
+  { version = "11.0.101", postinstall = "dotnet workload install wasm-tools" },
+  { version = "10.0.16", runtime = "dotnet" },
 ]
-"github:microsoft/apm" = { version = "v0.39.2", bin = "apm" }
+"github:microsoft/apm" = { version = "v0.39.4", bin = "apm" }
 "github:eljulians/skillfile" = { version = "v1.10.0", bin = "skillfile" }
 hk = "2.15.0"
 pkl = "0.33.1"
