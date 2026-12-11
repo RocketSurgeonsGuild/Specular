@@ -2,10 +2,10 @@
 
 - Kind: `interface`
 - Package: [Specular](/Specular/pr-preview/pr-499/api/specular.md)
-- Version: `0.5.1-pr.25`
+- Version: `0.5.1-pr.31`
 - Namespace: `Specular.Abstractions`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-499-merge.Sha.afd88113ee6373e39d2c67b324010f8b025420b5/src/Specular/Abstractions/IServiceDescriptorTypeSelector.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-499-merge.Sha.210172938147eda1783553b3726511fe2a229fc4/src/Specular/Abstractions/IServiceDescriptorTypeSelector.cs)
 - Implements: [IServiceDescriptorAssemblySelector](/Specular/pr-preview/pr-499/api/specular/iservicedescriptorassemblyselector.md)
 
 The Compiled Implementation Type Selector
