@@ -9,6 +9,11 @@
         <AssemblyName>Specular.Scanning</AssemblyName>
         <RootNamespace>Specular.Scanning</RootNamespace>
         <IsPackable>false</IsPackable>
+        <!--
+            These builds compile Specular.Scanning's sources for each supported Roslyn version; Specular.Scanning tracks that API, so no
+            PublicAPI/InternalAPI files (or public API analyzer) here.
+        -->
+        <RocketSurgeryPublicApiAnalyzers>false</RocketSurgeryPublicApiAnalyzers>
         <NoPackageAnalysis>true</NoPackageAnalysis>
         <!-- The roslyn5.0 build is the lib/netstandard2.0 reference generator authors compile against, so it carries the docs. -->
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
@@ -21,6 +26,8 @@
         <LangVersion>14</LangVersion>
         <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
         <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
+        <!-- Specular.Scanning declares no diagnostics: no AnalyzerReleases.*.md tracking files. -->
+        <RocketSurgeryAnalyzerReleaseFiles>false</RocketSurgeryAnalyzerReleaseFiles>
         <!-- Specular.Scanning runs the analyzers over these same files; repeating them per Roslyn variant only slows the build. -->
         <RunAnalyzers>false</RunAnalyzers>
     </PropertyGroup>

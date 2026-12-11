@@ -1,0 +1,287 @@
+#nullable enable
+override Specular.Diagnostics.AssemblyScanReport.Equals(object? obj) -> bool
+override Specular.Diagnostics.AssemblyScanReport.GetHashCode() -> int
+override Specular.Diagnostics.AssemblyScanReport.ToString() -> string!
+override Specular.Diagnostics.AssemblyScanReportEntry.Equals(object? obj) -> bool
+override Specular.Diagnostics.AssemblyScanReportEntry.GetHashCode() -> int
+override Specular.Diagnostics.AssemblyScanReportEntry.ToString() -> string!
+override Specular.Diagnostics.ScanResults.Equals(object? obj) -> bool
+override Specular.Diagnostics.ScanResults.GetHashCode() -> int
+override Specular.Diagnostics.ScanResults.ToString() -> string!
+override Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.Equals(object? obj) -> bool
+override Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.GetHashCode() -> int
+override Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.ToString() -> string!
+override Specular.Diagnostics.ServiceDescriptorScanReport.Equals(object? obj) -> bool
+override Specular.Diagnostics.ServiceDescriptorScanReport.GetHashCode() -> int
+override Specular.Diagnostics.ServiceDescriptorScanReport.ToString() -> string!
+override Specular.Diagnostics.ServiceDescriptorScanReportEntry.Equals(object? obj) -> bool
+override Specular.Diagnostics.ServiceDescriptorScanReportEntry.GetHashCode() -> int
+override Specular.Diagnostics.ServiceDescriptorScanReportEntry.ToString() -> string!
+override Specular.Diagnostics.TypeScanAssemblyReportEntry.Equals(object? obj) -> bool
+override Specular.Diagnostics.TypeScanAssemblyReportEntry.GetHashCode() -> int
+override Specular.Diagnostics.TypeScanAssemblyReportEntry.ToString() -> string!
+override Specular.Diagnostics.TypeScanReport.Equals(object? obj) -> bool
+override Specular.Diagnostics.TypeScanReport.GetHashCode() -> int
+override Specular.Diagnostics.TypeScanReport.ToString() -> string!
+override Specular.Diagnostics.TypeScanReportEntry.Equals(object? obj) -> bool
+override Specular.Diagnostics.TypeScanReportEntry.GetHashCode() -> int
+override Specular.Diagnostics.TypeScanReportEntry.ToString() -> string!
+Specular.Abstractions.ExcludeFromSpecularAttribute
+Specular.Abstractions.ExcludeFromSpecularAttribute.ExcludeFromSpecularAttribute() -> void
+Specular.Abstractions.IReflectionAssemblySelector
+Specular.Abstractions.IReflectionAssemblySelector.DependenciesFromAssemblyOf(System.Type! type) -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionAssemblySelector.DependenciesFromAssemblyOf<T>() -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionAssemblySelector.EntryAssembly() -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionAssemblySelector.FromAssemblies() -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionAssemblySelector.FromAssemblyOf(System.Type! type) -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionAssemblySelector.FromAssemblyOf<T>() -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionAssemblySelector.IncludeSystemAssemblies() -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionAssemblySelector.NotFromAssemblyOf(System.Type! type) -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionAssemblySelector.NotFromAssemblyOf<T>() -> Specular.Abstractions.IReflectionTypeSelector!
+Specular.Abstractions.IReflectionTypeSelector
+Specular.Abstractions.IReflectionTypeSelector.GetTypes() -> System.Collections.Generic.IEnumerable<System.Type!>!
+Specular.Abstractions.IReflectionTypeSelector.GetTypes(bool publicOnly) -> System.Collections.Generic.IEnumerable<System.Type!>!
+Specular.Abstractions.IReflectionTypeSelector.GetTypes(bool publicOnly, System.Action<Specular.Abstractions.ITypeFilter!>! action) -> System.Collections.Generic.IEnumerable<System.Type!>!
+Specular.Abstractions.IReflectionTypeSelector.GetTypes(System.Action<Specular.Abstractions.ITypeFilter!>! action) -> System.Collections.Generic.IEnumerable<System.Type!>!
+Specular.Abstractions.IServiceDescriptorAssemblySelector
+Specular.Abstractions.IServiceDescriptorAssemblySelector.DependenciesFromAssemblyOf(System.Type! type) -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorAssemblySelector.DependenciesFromAssemblyOf<T>() -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorAssemblySelector.EntryAssembly() -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorAssemblySelector.FromAssemblies() -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorAssemblySelector.FromAssemblyOf(System.Type! type) -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorAssemblySelector.FromAssemblyOf<T>() -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorAssemblySelector.IncludeSystemAssemblies() -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorAssemblySelector.NotFromAssemblyOf(System.Type! type) -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorAssemblySelector.NotFromAssemblyOf<T>() -> Specular.Abstractions.IServiceDescriptorTypeSelector!
+Specular.Abstractions.IServiceDescriptorTypeSelector
+Specular.Abstractions.IServiceDescriptorTypeSelector.AddClasses() -> Specular.Abstractions.IServiceTypeSelector!
+Specular.Abstractions.IServiceDescriptorTypeSelector.AddClasses(bool publicOnly) -> Specular.Abstractions.IServiceTypeSelector!
+Specular.Abstractions.IServiceDescriptorTypeSelector.AddClasses(System.Action<Specular.Abstractions.ITypeFilter!>! action) -> Specular.Abstractions.IServiceTypeSelector!
+Specular.Abstractions.IServiceDescriptorTypeSelector.AddClasses(System.Action<Specular.Abstractions.ITypeFilter!>! action, bool publicOnly) -> Specular.Abstractions.IServiceTypeSelector!
+Specular.Abstractions.IServiceLifetimeSelector
+Specular.Abstractions.IServiceLifetimeSelector.WithLifetime(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.Abstractions.IServiceLifetimeSelector.WithScopedLifetime() -> void
+Specular.Abstractions.IServiceLifetimeSelector.WithSingletonLifetime() -> void
+Specular.Abstractions.IServiceLifetimeSelector.WithTransientLifetime() -> void
+Specular.Abstractions.IServiceTypeSelector
+Specular.Abstractions.IServiceTypeSelector.As(System.Type! type) -> Specular.Abstractions.IServiceLifetimeSelector!
+Specular.Abstractions.IServiceTypeSelector.As<T>() -> Specular.Abstractions.IServiceLifetimeSelector!
+Specular.Abstractions.IServiceTypeSelector.AsImplementedInterfaces() -> Specular.Abstractions.IServiceLifetimeSelector!
+Specular.Abstractions.IServiceTypeSelector.AsImplementedInterfaces(System.Action<Specular.Abstractions.ITypeFilter!>! action) -> Specular.Abstractions.IServiceLifetimeSelector!
+Specular.Abstractions.IServiceTypeSelector.AsMatchingInterface() -> Specular.Abstractions.IServiceLifetimeSelector!
+Specular.Abstractions.IServiceTypeSelector.AsSelf() -> Specular.Abstractions.IServiceLifetimeSelector!
+Specular.Abstractions.IServiceTypeSelector.AsSelfWithInterfaces() -> Specular.Abstractions.IServiceLifetimeSelector!
+Specular.Abstractions.IServiceTypeSelector.AsSelfWithInterfaces(System.Action<Specular.Abstractions.ITypeFilter!>! action) -> Specular.Abstractions.IServiceLifetimeSelector!
+Specular.Abstractions.ITypeFilter
+Specular.Abstractions.ITypeFilter.AssignableTo(System.Type! type) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.AssignableTo<T>() -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.AssignableToAny(System.Type! type, params System.Type![]! types) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.Contains(string! value, params string![]! values) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.EndsWith(string! value, params string![]! values) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.InExactNamespaceOf(System.Type! type, params System.Type![]! types) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.InExactNamespaceOf<T>() -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.InExactNamespaces(string! first, params string![]! namespaces) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.InfoOf(Specular.Abstractions.TypeInfoFilter typeInfoFilter, params Specular.Abstractions.TypeInfoFilter[]! typeInfoFilters) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.InNamespaceOf(System.Type! type, params System.Type![]! types) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.InNamespaceOf<T>() -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.InNamespaces(string! first, params string![]! namespaces) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.KindOf(Specular.Abstractions.TypeKindFilter typeKindFilter, params Specular.Abstractions.TypeKindFilter[]! typeKindFilters) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotAssignableTo(System.Type! type) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotAssignableTo<T>() -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotAssignableToAny(System.Type! type, params System.Type![]! types) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotContains(string! value, params string![]! values) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotEndsWith(string! value, params string![]! values) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotInfoOf(Specular.Abstractions.TypeInfoFilter typeInfoFilter, params Specular.Abstractions.TypeInfoFilter[]! typeInfoFilters) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotInNamespaceOf(System.Type! type, params System.Type![]! types) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotInNamespaceOf<T>() -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotInNamespaces(string! first, params string![]! namespaces) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotKindOf(Specular.Abstractions.TypeKindFilter typeKindFilter, params Specular.Abstractions.TypeKindFilter[]! typeKindFilters) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.NotStartsWith(string! value, params string![]! values) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.StartsWith(string! value, params string![]! values) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.WithAnyAttribute(string? attributeFullName, params string![]! attributeFullNames) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.WithAnyAttribute(System.Type! attributeType, params System.Type![]! attributeTypes) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.WithAttribute(string? attributeFullName) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.WithAttribute(System.Type! attributeType) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.WithAttribute<T>() -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.WithoutAttribute(string? attributeFullName) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.WithoutAttribute(System.Type! attributeType) -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.ITypeFilter.WithoutAttribute<T>() -> Specular.Abstractions.ITypeFilter!
+Specular.Abstractions.SpecularHashAttribute
+Specular.Abstractions.SpecularHashAttribute.GeneratedHash.get -> string!
+Specular.Abstractions.SpecularHashAttribute.SpecularHashAttribute(string! generatedHash) -> void
+Specular.Abstractions.TypeInfoFilter
+Specular.Abstractions.TypeInfoFilter.Abstract = 1 -> Specular.Abstractions.TypeInfoFilter
+Specular.Abstractions.TypeInfoFilter.GenericType = 6 -> Specular.Abstractions.TypeInfoFilter
+Specular.Abstractions.TypeInfoFilter.Sealed = 5 -> Specular.Abstractions.TypeInfoFilter
+Specular.Abstractions.TypeInfoFilter.Static = -2 -> Specular.Abstractions.TypeInfoFilter
+Specular.Abstractions.TypeInfoFilter.Unknown = 0 -> Specular.Abstractions.TypeInfoFilter
+Specular.Abstractions.TypeInfoFilter.ValueType = 3 -> Specular.Abstractions.TypeInfoFilter
+Specular.Abstractions.TypeInfoFilter.Visible = 2 -> Specular.Abstractions.TypeInfoFilter
+Specular.Abstractions.TypeKindFilter
+Specular.Abstractions.TypeKindFilter.Array = 1 -> Specular.Abstractions.TypeKindFilter
+Specular.Abstractions.TypeKindFilter.Class = 2 -> Specular.Abstractions.TypeKindFilter
+Specular.Abstractions.TypeKindFilter.Delegate = 3 -> Specular.Abstractions.TypeKindFilter
+Specular.Abstractions.TypeKindFilter.Enum = 5 -> Specular.Abstractions.TypeKindFilter
+Specular.Abstractions.TypeKindFilter.Interface = 7 -> Specular.Abstractions.TypeKindFilter
+Specular.Abstractions.TypeKindFilter.Struct = 10 -> Specular.Abstractions.TypeKindFilter
+Specular.Diagnostics.AssemblyScanReport
+Specular.Diagnostics.AssemblyScanReport.<Clone>$() -> Specular.Diagnostics.AssemblyScanReport!
+Specular.Diagnostics.AssemblyScanReport.AssemblyScanReport(string! SourceAssemblyName, string! SourceExpression, System.Collections.Immutable.ImmutableList<Specular.Diagnostics.AssemblyScanReportEntry!>! Entries) -> void
+Specular.Diagnostics.AssemblyScanReport.Deconstruct(out string! SourceAssemblyName, out string! SourceExpression, out System.Collections.Immutable.ImmutableList<Specular.Diagnostics.AssemblyScanReportEntry!>! Entries) -> void
+Specular.Diagnostics.AssemblyScanReport.Entries.get -> System.Collections.Immutable.ImmutableList<Specular.Diagnostics.AssemblyScanReportEntry!>!
+Specular.Diagnostics.AssemblyScanReport.Entries.init -> void
+Specular.Diagnostics.AssemblyScanReport.Equals(Specular.Diagnostics.AssemblyScanReport? other) -> bool
+Specular.Diagnostics.AssemblyScanReport.SourceAssemblyName.get -> string!
+Specular.Diagnostics.AssemblyScanReport.SourceAssemblyName.init -> void
+Specular.Diagnostics.AssemblyScanReport.SourceExpression.get -> string!
+Specular.Diagnostics.AssemblyScanReport.SourceExpression.init -> void
+Specular.Diagnostics.AssemblyScanReportEntry
+Specular.Diagnostics.AssemblyScanReportEntry.<Clone>$() -> Specular.Diagnostics.AssemblyScanReportEntry!
+Specular.Diagnostics.AssemblyScanReportEntry.AssemblyName.get -> string!
+Specular.Diagnostics.AssemblyScanReportEntry.AssemblyName.init -> void
+Specular.Diagnostics.AssemblyScanReportEntry.AssemblyScanReportEntry(string! AssemblyName) -> void
+Specular.Diagnostics.AssemblyScanReportEntry.Deconstruct(out string! AssemblyName) -> void
+Specular.Diagnostics.AssemblyScanReportEntry.Equals(Specular.Diagnostics.AssemblyScanReportEntry? other) -> bool
+Specular.Diagnostics.ScanResults
+Specular.Diagnostics.ScanResults.<Clone>$() -> Specular.Diagnostics.ScanResults!
+Specular.Diagnostics.ScanResults.AssemblyScanReports.get -> System.Collections.Immutable.ImmutableList<Specular.Diagnostics.AssemblyScanReport!>!
+Specular.Diagnostics.ScanResults.AssemblyScanReports.init -> void
+Specular.Diagnostics.ScanResults.Deconstruct(out System.Collections.Immutable.ImmutableList<Specular.Diagnostics.AssemblyScanReport!>! AssemblyScanReports, out System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanReport!>! TypeScanReports, out System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorScanReport!>! ServiceDescriptorScanReports) -> void
+Specular.Diagnostics.ScanResults.Equals(Specular.Diagnostics.ScanResults? other) -> bool
+Specular.Diagnostics.ScanResults.ScanResults(System.Collections.Immutable.ImmutableList<Specular.Diagnostics.AssemblyScanReport!>! AssemblyScanReports, System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanReport!>! TypeScanReports, System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorScanReport!>! ServiceDescriptorScanReports) -> void
+Specular.Diagnostics.ScanResults.ServiceDescriptorScanReports.get -> System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorScanReport!>!
+Specular.Diagnostics.ScanResults.ServiceDescriptorScanReports.init -> void
+Specular.Diagnostics.ScanResults.TypeScanReports.get -> System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanReport!>!
+Specular.Diagnostics.ScanResults.TypeScanReports.init -> void
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.<Clone>$() -> Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry!
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.AssemblyName.get -> string!
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.AssemblyName.init -> void
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.Deconstruct(out string! AssemblyName, out System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorScanReportEntry!>! Entries) -> void
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.Entries.get -> System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorScanReportEntry!>!
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.Entries.init -> void
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.Equals(Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry? other) -> bool
+Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.ServiceDescriptorAssemblyScanReportEntry(string! AssemblyName, System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorScanReportEntry!>! Entries) -> void
+Specular.Diagnostics.ServiceDescriptorScanReport
+Specular.Diagnostics.ServiceDescriptorScanReport.<Clone>$() -> Specular.Diagnostics.ServiceDescriptorScanReport!
+Specular.Diagnostics.ServiceDescriptorScanReport.Deconstruct(out string! SourceAssemblyName, out string! SourceExpression, out System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry!>! Entries) -> void
+Specular.Diagnostics.ServiceDescriptorScanReport.Entries.get -> System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry!>!
+Specular.Diagnostics.ServiceDescriptorScanReport.Entries.init -> void
+Specular.Diagnostics.ServiceDescriptorScanReport.Equals(Specular.Diagnostics.ServiceDescriptorScanReport? other) -> bool
+Specular.Diagnostics.ServiceDescriptorScanReport.ServiceDescriptorScanReport(string! SourceAssemblyName, string! SourceExpression, System.Collections.Immutable.ImmutableList<Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry!>! Entries) -> void
+Specular.Diagnostics.ServiceDescriptorScanReport.SourceAssemblyName.get -> string!
+Specular.Diagnostics.ServiceDescriptorScanReport.SourceAssemblyName.init -> void
+Specular.Diagnostics.ServiceDescriptorScanReport.SourceExpression.get -> string!
+Specular.Diagnostics.ServiceDescriptorScanReport.SourceExpression.init -> void
+Specular.Diagnostics.ServiceDescriptorScanReportEntry
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.<Clone>$() -> Specular.Diagnostics.ServiceDescriptorScanReportEntry!
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.Deconstruct(out Microsoft.Extensions.DependencyInjection.ServiceLifetime ServiceLifetime, out string! ServiceTypeName, out string! ImplementationTypeName) -> void
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.Equals(Specular.Diagnostics.ServiceDescriptorScanReportEntry? other) -> bool
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.ImplementationTypeName.get -> string!
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.ImplementationTypeName.init -> void
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.ServiceDescriptorScanReportEntry(Microsoft.Extensions.DependencyInjection.ServiceLifetime ServiceLifetime, string! ServiceTypeName, string! ImplementationTypeName) -> void
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.ServiceLifetime.get -> Microsoft.Extensions.DependencyInjection.ServiceLifetime
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.ServiceLifetime.init -> void
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.ServiceTypeName.get -> string!
+Specular.Diagnostics.ServiceDescriptorScanReportEntry.ServiceTypeName.init -> void
+Specular.Diagnostics.TypeScanAssemblyReportEntry
+Specular.Diagnostics.TypeScanAssemblyReportEntry.<Clone>$() -> Specular.Diagnostics.TypeScanAssemblyReportEntry!
+Specular.Diagnostics.TypeScanAssemblyReportEntry.AssemblyName.get -> string!
+Specular.Diagnostics.TypeScanAssemblyReportEntry.AssemblyName.init -> void
+Specular.Diagnostics.TypeScanAssemblyReportEntry.Deconstruct(out string! AssemblyName, out System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanReportEntry!>! Entries) -> void
+Specular.Diagnostics.TypeScanAssemblyReportEntry.Entries.get -> System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanReportEntry!>!
+Specular.Diagnostics.TypeScanAssemblyReportEntry.Entries.init -> void
+Specular.Diagnostics.TypeScanAssemblyReportEntry.Equals(Specular.Diagnostics.TypeScanAssemblyReportEntry? other) -> bool
+Specular.Diagnostics.TypeScanAssemblyReportEntry.TypeScanAssemblyReportEntry(string! AssemblyName, System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanReportEntry!>! Entries) -> void
+Specular.Diagnostics.TypeScanReport
+Specular.Diagnostics.TypeScanReport.<Clone>$() -> Specular.Diagnostics.TypeScanReport!
+Specular.Diagnostics.TypeScanReport.Deconstruct(out string! SourceAssemblyName, out string! SourceExpression, out System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanAssemblyReportEntry!>! Entries) -> void
+Specular.Diagnostics.TypeScanReport.Entries.get -> System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanAssemblyReportEntry!>!
+Specular.Diagnostics.TypeScanReport.Entries.init -> void
+Specular.Diagnostics.TypeScanReport.Equals(Specular.Diagnostics.TypeScanReport? other) -> bool
+Specular.Diagnostics.TypeScanReport.SourceAssemblyName.get -> string!
+Specular.Diagnostics.TypeScanReport.SourceAssemblyName.init -> void
+Specular.Diagnostics.TypeScanReport.SourceExpression.get -> string!
+Specular.Diagnostics.TypeScanReport.SourceExpression.init -> void
+Specular.Diagnostics.TypeScanReport.TypeScanReport(string! SourceAssemblyName, string! SourceExpression, System.Collections.Immutable.ImmutableList<Specular.Diagnostics.TypeScanAssemblyReportEntry!>! Entries) -> void
+Specular.Diagnostics.TypeScanReportEntry
+Specular.Diagnostics.TypeScanReportEntry.<Clone>$() -> Specular.Diagnostics.TypeScanReportEntry!
+Specular.Diagnostics.TypeScanReportEntry.Deconstruct(out string! TypeName) -> void
+Specular.Diagnostics.TypeScanReportEntry.Equals(Specular.Diagnostics.TypeScanReportEntry? other) -> bool
+Specular.Diagnostics.TypeScanReportEntry.TypeName.get -> string!
+Specular.Diagnostics.TypeScanReportEntry.TypeName.init -> void
+Specular.Diagnostics.TypeScanReportEntry.TypeScanReportEntry(string! TypeName) -> void
+Specular.ISpecularProvider
+Specular.ISpecularProvider.GetAssemblies(System.Action<Specular.Abstractions.IReflectionAssemblySelector!>! action, int lineNumber = 0, string! filePath = "", string! argumentExpression = "") -> System.Collections.Generic.IEnumerable<System.Reflection.Assembly!>!
+Specular.ISpecularProvider.GetTypes(System.Func<Specular.Abstractions.IReflectionTypeSelector!, System.Collections.Generic.IEnumerable<System.Type!>!>! selector, int lineNumber = 0, string! filePath = "", string! argumentExpression = "") -> System.Collections.Generic.IEnumerable<System.Type!>!
+Specular.ISpecularProvider.Scan(Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Action<Specular.Abstractions.IServiceDescriptorAssemblySelector!>! selector, int lineNumber = 0, string! filePath = "", string! argumentExpression = "") -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+Specular.KeyedServiceRegistrationAttribute
+Specular.KeyedServiceRegistrationAttribute.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime, params System.Type![]! serviceTypes) -> void
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7, TService8>
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7, TService8>.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7>
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7>.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6>
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6>.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5>
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5>.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4>
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4>.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3>
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2, TService3>.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2>
+Specular.KeyedServiceRegistrationAttribute<TService1, TService2>.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.KeyedServiceRegistrationAttribute<TService>
+Specular.KeyedServiceRegistrationAttribute<TService>.KeyedServiceRegistrationAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.KeyedServiceRegistrationBaseAttribute
+Specular.KeyedServiceRegistrationBaseAttribute.Key.get -> object?
+Specular.KeyedServiceRegistrationBaseAttribute.KeyedServiceRegistrationBaseAttribute(object? key, Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime, params System.Type![]! serviceTypes) -> void
+Specular.KeyedServiceRegistrationBaseAttribute.Lifetime.get -> Microsoft.Extensions.DependencyInjection.ServiceLifetime
+Specular.KeyedServiceRegistrationBaseAttribute.ServiceTypes.get -> System.Collections.Immutable.ImmutableArray<System.Type!>
+Specular.RegistrationLifetimeAttribute
+Specular.RegistrationLifetimeAttribute.Lifetime.get -> Microsoft.Extensions.DependencyInjection.ServiceLifetime
+Specular.RegistrationLifetimeAttribute.RegistrationLifetimeAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationAttribute
+Specular.ServiceRegistrationAttribute.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime, params System.Type![]! serviceTypes) -> void
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7, TService8>
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7, TService8>.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7>
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7>.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6>
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6>.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5>
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5>.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4>
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3, TService4>.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3>
+Specular.ServiceRegistrationAttribute<TService1, TService2, TService3>.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationAttribute<TService1, TService2>
+Specular.ServiceRegistrationAttribute<TService1, TService2>.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationAttribute<TService>
+Specular.ServiceRegistrationAttribute<TService>.ServiceRegistrationAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime) -> void
+Specular.ServiceRegistrationBaseAttribute
+Specular.ServiceRegistrationBaseAttribute.Lifetime.get -> Microsoft.Extensions.DependencyInjection.ServiceLifetime
+Specular.ServiceRegistrationBaseAttribute.ServiceRegistrationBaseAttribute(Microsoft.Extensions.DependencyInjection.ServiceLifetime lifetime, params System.Type![]! serviceTypes) -> void
+Specular.ServiceRegistrationBaseAttribute.ServiceTypes.get -> System.Collections.Immutable.ImmutableArray<System.Type!>
+Specular.SpecularProviderServiceCollectionExtensions
+Specular.SpecularSupport
+static Specular.Diagnostics.AssemblyScanReport.operator !=(Specular.Diagnostics.AssemblyScanReport? left, Specular.Diagnostics.AssemblyScanReport? right) -> bool
+static Specular.Diagnostics.AssemblyScanReport.operator ==(Specular.Diagnostics.AssemblyScanReport? left, Specular.Diagnostics.AssemblyScanReport? right) -> bool
+static Specular.Diagnostics.AssemblyScanReportEntry.operator !=(Specular.Diagnostics.AssemblyScanReportEntry? left, Specular.Diagnostics.AssemblyScanReportEntry? right) -> bool
+static Specular.Diagnostics.AssemblyScanReportEntry.operator ==(Specular.Diagnostics.AssemblyScanReportEntry? left, Specular.Diagnostics.AssemblyScanReportEntry? right) -> bool
+static Specular.Diagnostics.ScanResults.operator !=(Specular.Diagnostics.ScanResults? left, Specular.Diagnostics.ScanResults? right) -> bool
+static Specular.Diagnostics.ScanResults.operator ==(Specular.Diagnostics.ScanResults? left, Specular.Diagnostics.ScanResults? right) -> bool
+static Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.operator !=(Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry? left, Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry? right) -> bool
+static Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry.operator ==(Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry? left, Specular.Diagnostics.ServiceDescriptorAssemblyScanReportEntry? right) -> bool
+static Specular.Diagnostics.ServiceDescriptorScanReport.operator !=(Specular.Diagnostics.ServiceDescriptorScanReport? left, Specular.Diagnostics.ServiceDescriptorScanReport? right) -> bool
+static Specular.Diagnostics.ServiceDescriptorScanReport.operator ==(Specular.Diagnostics.ServiceDescriptorScanReport? left, Specular.Diagnostics.ServiceDescriptorScanReport? right) -> bool
+static Specular.Diagnostics.ServiceDescriptorScanReportEntry.operator !=(Specular.Diagnostics.ServiceDescriptorScanReportEntry? left, Specular.Diagnostics.ServiceDescriptorScanReportEntry? right) -> bool
+static Specular.Diagnostics.ServiceDescriptorScanReportEntry.operator ==(Specular.Diagnostics.ServiceDescriptorScanReportEntry? left, Specular.Diagnostics.ServiceDescriptorScanReportEntry? right) -> bool
+static Specular.Diagnostics.TypeScanAssemblyReportEntry.operator !=(Specular.Diagnostics.TypeScanAssemblyReportEntry? left, Specular.Diagnostics.TypeScanAssemblyReportEntry? right) -> bool
+static Specular.Diagnostics.TypeScanAssemblyReportEntry.operator ==(Specular.Diagnostics.TypeScanAssemblyReportEntry? left, Specular.Diagnostics.TypeScanAssemblyReportEntry? right) -> bool
+static Specular.Diagnostics.TypeScanReport.operator !=(Specular.Diagnostics.TypeScanReport? left, Specular.Diagnostics.TypeScanReport? right) -> bool
+static Specular.Diagnostics.TypeScanReport.operator ==(Specular.Diagnostics.TypeScanReport? left, Specular.Diagnostics.TypeScanReport? right) -> bool
+static Specular.Diagnostics.TypeScanReportEntry.operator !=(Specular.Diagnostics.TypeScanReportEntry? left, Specular.Diagnostics.TypeScanReportEntry? right) -> bool
+static Specular.Diagnostics.TypeScanReportEntry.operator ==(Specular.Diagnostics.TypeScanReportEntry? left, Specular.Diagnostics.TypeScanReportEntry? right) -> bool
+static Specular.SpecularProviderServiceCollectionExtensions.AddSpecularServiceRegistrations(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Specular.ISpecularProvider! provider) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Specular.SpecularSupport.GetArgumentExpressionHash(string! argumentExpression) -> string!

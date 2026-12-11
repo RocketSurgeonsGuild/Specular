@@ -1,0 +1,301 @@
+#nullable enable
+override Specular.Analyzers.Configuration.AnyTypeData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.AnyTypeData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.AnyTypeData.ToString() -> string!
+override Specular.Analyzers.Configuration.AssemblyCollectionData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.AssemblyCollectionData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.AssemblyCollectionData.ToString() -> string!
+override Specular.Analyzers.Configuration.AssemblyFilterData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.AssemblyFilterData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.AssemblyFilterData.ToString() -> string!
+override Specular.Analyzers.Configuration.AssemblyScanReportEntryData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.AssemblyScanReportEntryData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.AssemblyScanReportEntryData.ToString() -> string!
+override Specular.Analyzers.Configuration.AssignableToAnyTypeData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.AssignableToAnyTypeData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.AssignableToAnyTypeData.ToString() -> string!
+override Specular.Analyzers.Configuration.AssignableToTypeData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.AssignableToTypeData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.AssignableToTypeData.ToString() -> string!
+override Specular.Analyzers.Configuration.GetAssemblyConfiguration.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.GetAssemblyConfiguration.GetHashCode() -> int
+override Specular.Analyzers.Configuration.GetAssemblyConfiguration.ToString() -> string!
+override Specular.Analyzers.Configuration.ScanReportTypeData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.ScanReportTypeData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.ScanReportTypeData.ToString() -> string!
+override Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.ToString() -> string!
+override Specular.Analyzers.Configuration.TypeKindFilterData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.TypeKindFilterData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.TypeKindFilterData.ToString() -> string!
+override Specular.Analyzers.Configuration.TypeScanReportEntryData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.TypeScanReportEntryData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.TypeScanReportEntryData.ToString() -> string!
+override Specular.Analyzers.Configuration.WithAttributeData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.WithAttributeData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.WithAttributeData.ToString() -> string!
+override Specular.Analyzers.Configuration.WithAttributeStringData.Equals(object? obj) -> bool
+override Specular.Analyzers.Configuration.WithAttributeStringData.GetHashCode() -> int
+override Specular.Analyzers.Configuration.WithAttributeStringData.ToString() -> string!
+override Specular.Analyzers.ResolvedSourceLocation.Equals(object? obj) -> bool
+override Specular.Analyzers.ResolvedSourceLocation.GetHashCode() -> int
+override Specular.Analyzers.ResolvedSourceLocation.ToString() -> string!
+override Specular.Analyzers.SourceLocation.Equals(object? obj) -> bool
+override Specular.Analyzers.SourceLocation.GetHashCode() -> int
+override Specular.Analyzers.SourceLocation.ToString() -> string!
+Specular.Analyzers.AssemblyProviders.MustBeAnExpressionException
+Specular.Analyzers.AssemblyProviders.MustBeAnExpressionException.Location.get -> Microsoft.CodeAnalysis.Location!
+Specular.Analyzers.AssemblyProviders.MustBeAnExpressionException.MustBeAnExpressionException(Microsoft.CodeAnalysis.Location! location, string! expression) -> void
+Specular.Analyzers.Configuration.AnyTypeData
+Specular.Analyzers.Configuration.AnyTypeData.AnyTypeData(Specular.Analyzers.Configuration.AnyTypeData! original) -> void
+Specular.Analyzers.Configuration.AnyTypeData.AnyTypeData(string! Assembly, string! Type, bool UnboundGenericType) -> void
+Specular.Analyzers.Configuration.AnyTypeData.Assembly.get -> string!
+Specular.Analyzers.Configuration.AnyTypeData.Assembly.init -> void
+Specular.Analyzers.Configuration.AnyTypeData.Deconstruct(out string! Assembly, out string! Type, out bool UnboundGenericType) -> void
+Specular.Analyzers.Configuration.AnyTypeData.Type.get -> string!
+Specular.Analyzers.Configuration.AnyTypeData.Type.init -> void
+Specular.Analyzers.Configuration.AnyTypeData.UnboundGenericType.get -> bool
+Specular.Analyzers.Configuration.AnyTypeData.UnboundGenericType.init -> void
+Specular.Analyzers.Configuration.AssemblyCollectionData
+Specular.Analyzers.Configuration.AssemblyCollectionData.Assembly.get -> Specular.Analyzers.Configuration.AssemblyFilterData!
+Specular.Analyzers.Configuration.AssemblyCollectionData.Assembly.init -> void
+Specular.Analyzers.Configuration.AssemblyCollectionData.AssemblyCollectionData(Specular.Analyzers.Configuration.AssemblyCollectionData! original) -> void
+Specular.Analyzers.Configuration.AssemblyCollectionData.AssemblyCollectionData(Specular.Analyzers.SourceLocation! Location, Specular.Analyzers.Configuration.AssemblyFilterData! Assembly) -> void
+Specular.Analyzers.Configuration.AssemblyCollectionData.Deconstruct(out Specular.Analyzers.SourceLocation! Location, out Specular.Analyzers.Configuration.AssemblyFilterData! Assembly) -> void
+Specular.Analyzers.Configuration.AssemblyCollectionData.Location.get -> Specular.Analyzers.SourceLocation!
+Specular.Analyzers.Configuration.AssemblyCollectionData.Location.init -> void
+Specular.Analyzers.Configuration.AssemblyFilterData
+Specular.Analyzers.Configuration.AssemblyFilterData.AllAssembly.get -> bool
+Specular.Analyzers.Configuration.AssemblyFilterData.AllAssembly.init -> void
+Specular.Analyzers.Configuration.AssemblyFilterData.Assembly.get -> System.Collections.Immutable.ImmutableArray<string!>
+Specular.Analyzers.Configuration.AssemblyFilterData.Assembly.init -> void
+Specular.Analyzers.Configuration.AssemblyFilterData.AssemblyDependencies.get -> System.Collections.Immutable.ImmutableArray<string!>
+Specular.Analyzers.Configuration.AssemblyFilterData.AssemblyDependencies.init -> void
+Specular.Analyzers.Configuration.AssemblyFilterData.AssemblyFilterData(bool AllAssembly, bool IncludeSystem, System.Collections.Immutable.ImmutableArray<string!> Assembly, System.Collections.Immutable.ImmutableArray<string!> NotAssembly, System.Collections.Immutable.ImmutableArray<string!> AssemblyDependencies) -> void
+Specular.Analyzers.Configuration.AssemblyFilterData.AssemblyFilterData(Specular.Analyzers.Configuration.AssemblyFilterData! original) -> void
+Specular.Analyzers.Configuration.AssemblyFilterData.Deconstruct(out bool AllAssembly, out bool IncludeSystem, out System.Collections.Immutable.ImmutableArray<string!> Assembly, out System.Collections.Immutable.ImmutableArray<string!> NotAssembly, out System.Collections.Immutable.ImmutableArray<string!> AssemblyDependencies) -> void
+Specular.Analyzers.Configuration.AssemblyFilterData.IncludeSystem.get -> bool
+Specular.Analyzers.Configuration.AssemblyFilterData.IncludeSystem.init -> void
+Specular.Analyzers.Configuration.AssemblyFilterData.NotAssembly.get -> System.Collections.Immutable.ImmutableArray<string!>
+Specular.Analyzers.Configuration.AssemblyFilterData.NotAssembly.init -> void
+Specular.Analyzers.Configuration.AssemblyScanReportEntryData
+Specular.Analyzers.Configuration.AssemblyScanReportEntryData.Assembly.get -> string!
+Specular.Analyzers.Configuration.AssemblyScanReportEntryData.Assembly.init -> void
+Specular.Analyzers.Configuration.AssemblyScanReportEntryData.AssemblyScanReportEntryData(Specular.Analyzers.Configuration.AssemblyScanReportEntryData! original) -> void
+Specular.Analyzers.Configuration.AssemblyScanReportEntryData.AssemblyScanReportEntryData(string! Assembly) -> void
+Specular.Analyzers.Configuration.AssemblyScanReportEntryData.Deconstruct(out string! Assembly) -> void
+Specular.Analyzers.Configuration.AssignableToAnyTypeData
+Specular.Analyzers.Configuration.AssignableToAnyTypeData.AssignableToAnyTypeData(bool Include, System.Collections.Immutable.ImmutableArray<Specular.Analyzers.Configuration.AnyTypeData!> Types) -> void
+Specular.Analyzers.Configuration.AssignableToAnyTypeData.AssignableToAnyTypeData(Specular.Analyzers.Configuration.AssignableToAnyTypeData! original) -> void
+Specular.Analyzers.Configuration.AssignableToAnyTypeData.Deconstruct(out bool Include, out System.Collections.Immutable.ImmutableArray<Specular.Analyzers.Configuration.AnyTypeData!> Types) -> void
+Specular.Analyzers.Configuration.AssignableToAnyTypeData.Include.get -> bool
+Specular.Analyzers.Configuration.AssignableToAnyTypeData.Include.init -> void
+Specular.Analyzers.Configuration.AssignableToAnyTypeData.Types.get -> System.Collections.Immutable.ImmutableArray<Specular.Analyzers.Configuration.AnyTypeData!>
+Specular.Analyzers.Configuration.AssignableToAnyTypeData.Types.init -> void
+Specular.Analyzers.Configuration.AssignableToTypeData
+Specular.Analyzers.Configuration.AssignableToTypeData.Assembly.get -> string!
+Specular.Analyzers.Configuration.AssignableToTypeData.Assembly.init -> void
+Specular.Analyzers.Configuration.AssignableToTypeData.AssignableToTypeData(bool Include, string! Assembly, string! Type, bool UnboundGenericType) -> void
+Specular.Analyzers.Configuration.AssignableToTypeData.AssignableToTypeData(Specular.Analyzers.Configuration.AssignableToTypeData! original) -> void
+Specular.Analyzers.Configuration.AssignableToTypeData.Deconstruct(out bool Include, out string! Assembly, out string! Type, out bool UnboundGenericType) -> void
+Specular.Analyzers.Configuration.AssignableToTypeData.Include.get -> bool
+Specular.Analyzers.Configuration.AssignableToTypeData.Include.init -> void
+Specular.Analyzers.Configuration.AssignableToTypeData.Type.get -> string!
+Specular.Analyzers.Configuration.AssignableToTypeData.Type.init -> void
+Specular.Analyzers.Configuration.AssignableToTypeData.UnboundGenericType.get -> bool
+Specular.Analyzers.Configuration.AssignableToTypeData.UnboundGenericType.init -> void
+Specular.Analyzers.Configuration.GetAssemblyConfiguration
+Specular.Analyzers.Configuration.GetAssemblyConfiguration.Assembly.get -> Specular.Analyzers.Configuration.AssemblyCollectionData!
+Specular.Analyzers.Configuration.GetAssemblyConfiguration.Assembly.init -> void
+Specular.Analyzers.Configuration.GetAssemblyConfiguration.Deconstruct(out Specular.Analyzers.Configuration.AssemblyCollectionData! Assembly) -> void
+Specular.Analyzers.Configuration.GetAssemblyConfiguration.GetAssemblyConfiguration(Specular.Analyzers.Configuration.AssemblyCollectionData! Assembly) -> void
+Specular.Analyzers.Configuration.GetAssemblyConfiguration.GetAssemblyConfiguration(Specular.Analyzers.Configuration.GetAssemblyConfiguration! original) -> void
+Specular.Analyzers.Configuration.GetAssemblyConfiguration.Type.get -> string!
+Specular.Analyzers.Configuration.ScanReportTypeData
+Specular.Analyzers.Configuration.ScanReportTypeData.Assembly.get -> string!
+Specular.Analyzers.Configuration.ScanReportTypeData.Assembly.init -> void
+Specular.Analyzers.Configuration.ScanReportTypeData.Deconstruct(out string! Assembly, out string! Type) -> void
+Specular.Analyzers.Configuration.ScanReportTypeData.ScanReportTypeData(Specular.Analyzers.Configuration.ScanReportTypeData! original) -> void
+Specular.Analyzers.Configuration.ScanReportTypeData.ScanReportTypeData(string! Assembly, string! Type) -> void
+Specular.Analyzers.Configuration.ScanReportTypeData.Type.get -> string!
+Specular.Analyzers.Configuration.ScanReportTypeData.Type.init -> void
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.Deconstruct(out string! Lifetime, out string! ServiceType, out string! ImplementationType) -> void
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.ImplementationType.get -> string!
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.ImplementationType.init -> void
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.Lifetime.get -> string!
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.Lifetime.init -> void
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.ServiceDescriptorScanReportEntryData(Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData! original) -> void
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.ServiceDescriptorScanReportEntryData(string! Lifetime, string! ServiceType, string! ImplementationType) -> void
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.ServiceType.get -> string!
+Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.ServiceType.init -> void
+Specular.Analyzers.Configuration.TypeKindFilterData
+Specular.Analyzers.Configuration.TypeKindFilterData.Deconstruct(out bool Include, out System.Collections.Immutable.ImmutableArray<Microsoft.CodeAnalysis.TypeKind> TypeKinds) -> void
+Specular.Analyzers.Configuration.TypeKindFilterData.Include.get -> bool
+Specular.Analyzers.Configuration.TypeKindFilterData.Include.init -> void
+Specular.Analyzers.Configuration.TypeKindFilterData.TypeKindFilterData(bool Include, System.Collections.Immutable.ImmutableArray<Microsoft.CodeAnalysis.TypeKind> TypeKinds) -> void
+Specular.Analyzers.Configuration.TypeKindFilterData.TypeKindFilterData(Specular.Analyzers.Configuration.TypeKindFilterData! original) -> void
+Specular.Analyzers.Configuration.TypeKindFilterData.TypeKinds.get -> System.Collections.Immutable.ImmutableArray<Microsoft.CodeAnalysis.TypeKind>
+Specular.Analyzers.Configuration.TypeKindFilterData.TypeKinds.init -> void
+Specular.Analyzers.Configuration.TypeScanReportEntryData
+Specular.Analyzers.Configuration.TypeScanReportEntryData.Deconstruct(out string! Type) -> void
+Specular.Analyzers.Configuration.TypeScanReportEntryData.Type.get -> string!
+Specular.Analyzers.Configuration.TypeScanReportEntryData.Type.init -> void
+Specular.Analyzers.Configuration.TypeScanReportEntryData.TypeScanReportEntryData(Specular.Analyzers.Configuration.TypeScanReportEntryData! original) -> void
+Specular.Analyzers.Configuration.TypeScanReportEntryData.TypeScanReportEntryData(string! Type) -> void
+Specular.Analyzers.Configuration.WithAttributeData
+Specular.Analyzers.Configuration.WithAttributeData.Assembly.get -> string!
+Specular.Analyzers.Configuration.WithAttributeData.Assembly.init -> void
+Specular.Analyzers.Configuration.WithAttributeData.Attribute.get -> string!
+Specular.Analyzers.Configuration.WithAttributeData.Attribute.init -> void
+Specular.Analyzers.Configuration.WithAttributeData.Deconstruct(out bool Include, out string! Assembly, out string! Attribute, out bool UnboundGenericType) -> void
+Specular.Analyzers.Configuration.WithAttributeData.Include.get -> bool
+Specular.Analyzers.Configuration.WithAttributeData.Include.init -> void
+Specular.Analyzers.Configuration.WithAttributeData.UnboundGenericType.get -> bool
+Specular.Analyzers.Configuration.WithAttributeData.UnboundGenericType.init -> void
+Specular.Analyzers.Configuration.WithAttributeData.WithAttributeData(bool Include, string! Assembly, string! Attribute, bool UnboundGenericType) -> void
+Specular.Analyzers.Configuration.WithAttributeData.WithAttributeData(Specular.Analyzers.Configuration.WithAttributeData! original) -> void
+Specular.Analyzers.Configuration.WithAttributeStringData
+Specular.Analyzers.Configuration.WithAttributeStringData.Attribute.get -> string!
+Specular.Analyzers.Configuration.WithAttributeStringData.Attribute.init -> void
+Specular.Analyzers.Configuration.WithAttributeStringData.Deconstruct(out bool Include, out string! Attribute) -> void
+Specular.Analyzers.Configuration.WithAttributeStringData.Include.get -> bool
+Specular.Analyzers.Configuration.WithAttributeStringData.Include.init -> void
+Specular.Analyzers.Configuration.WithAttributeStringData.WithAttributeStringData(bool Include, string! Attribute) -> void
+Specular.Analyzers.Configuration.WithAttributeStringData.WithAttributeStringData(Specular.Analyzers.Configuration.WithAttributeStringData! original) -> void
+Specular.Analyzers.Descriptors.ClassFilter
+Specular.Analyzers.Descriptors.ClassFilter.All = 1 -> Specular.Analyzers.Descriptors.ClassFilter
+Specular.Analyzers.Descriptors.ClassFilter.PublicOnly = 2 -> Specular.Analyzers.Descriptors.ClassFilter
+Specular.Analyzers.ResolvedSourceLocation
+Specular.Analyzers.ResolvedSourceLocation.Deconstruct(out Specular.Analyzers.SourceLocation! Location, out string! Expression, out System.Collections.Immutable.ImmutableHashSet<string!>! PrivateAssemblies, out System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.TypeScanReportEntryData!>! DiscoveredTypes, out System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.AssemblyScanReportEntryData!>! DiscoveredAssemblies, out System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData!>! DiscoveredServiceDescriptors, out string? ScannedAssemblyName) -> void
+Specular.Analyzers.ResolvedSourceLocation.DiscoveredAssemblies.get -> System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.AssemblyScanReportEntryData!>!
+Specular.Analyzers.ResolvedSourceLocation.DiscoveredAssemblies.init -> void
+Specular.Analyzers.ResolvedSourceLocation.DiscoveredServiceDescriptors.get -> System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData!>!
+Specular.Analyzers.ResolvedSourceLocation.DiscoveredServiceDescriptors.init -> void
+Specular.Analyzers.ResolvedSourceLocation.DiscoveredTypes.get -> System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.TypeScanReportEntryData!>!
+Specular.Analyzers.ResolvedSourceLocation.DiscoveredTypes.init -> void
+Specular.Analyzers.ResolvedSourceLocation.Expression.get -> string!
+Specular.Analyzers.ResolvedSourceLocation.Expression.init -> void
+Specular.Analyzers.ResolvedSourceLocation.Location.get -> Specular.Analyzers.SourceLocation!
+Specular.Analyzers.ResolvedSourceLocation.Location.init -> void
+Specular.Analyzers.ResolvedSourceLocation.PrivateAssemblies.get -> System.Collections.Immutable.ImmutableHashSet<string!>!
+Specular.Analyzers.ResolvedSourceLocation.PrivateAssemblies.init -> void
+Specular.Analyzers.ResolvedSourceLocation.ResolvedSourceLocation(Specular.Analyzers.ResolvedSourceLocation! original) -> void
+Specular.Analyzers.ResolvedSourceLocation.ResolvedSourceLocation(Specular.Analyzers.SourceLocation! Location, string! Expression, System.Collections.Immutable.ImmutableHashSet<string!>! PrivateAssemblies, System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.TypeScanReportEntryData!>! DiscoveredTypes, System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.AssemblyScanReportEntryData!>! DiscoveredAssemblies, System.Collections.Immutable.ImmutableList<Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData!>! DiscoveredServiceDescriptors, string? ScannedAssemblyName) -> void
+Specular.Analyzers.ResolvedSourceLocation.ScannedAssemblyName.get -> string?
+Specular.Analyzers.ResolvedSourceLocation.ScannedAssemblyName.init -> void
+Specular.Analyzers.SourceLocation
+Specular.Analyzers.SourceLocation.Deconstruct(out Specular.Analyzers.SourceLocationKind Kind, out int LineNumber, out string! FilePath, out string! ExpressionHash, out string! SourceAssemblyName, out string! SourceExpression) -> void
+Specular.Analyzers.SourceLocation.ExpressionHash.get -> string!
+Specular.Analyzers.SourceLocation.ExpressionHash.init -> void
+Specular.Analyzers.SourceLocation.FileName.get -> string!
+Specular.Analyzers.SourceLocation.FilePath.get -> string!
+Specular.Analyzers.SourceLocation.FilePath.init -> void
+Specular.Analyzers.SourceLocation.Kind.get -> Specular.Analyzers.SourceLocationKind
+Specular.Analyzers.SourceLocation.Kind.init -> void
+Specular.Analyzers.SourceLocation.LineNumber.get -> int
+Specular.Analyzers.SourceLocation.LineNumber.init -> void
+Specular.Analyzers.SourceLocation.SourceAssemblyName.get -> string!
+Specular.Analyzers.SourceLocation.SourceAssemblyName.init -> void
+Specular.Analyzers.SourceLocation.SourceExpression.get -> string!
+Specular.Analyzers.SourceLocation.SourceExpression.init -> void
+Specular.Analyzers.SourceLocation.SourceLocation(Specular.Analyzers.SourceLocation! original) -> void
+Specular.Analyzers.SourceLocation.SourceLocation(Specular.Analyzers.SourceLocationKind Kind, int LineNumber, string! FilePath, string! ExpressionHash, string! SourceAssemblyName = "", string! SourceExpression = "") -> void
+Specular.Analyzers.SourceLocationKind
+Specular.Analyzers.SourceLocationKind.Assembly = 0 -> Specular.Analyzers.SourceLocationKind
+Specular.Analyzers.SourceLocationKind.Reflection = 1 -> Specular.Analyzers.SourceLocationKind
+Specular.Analyzers.SourceLocationKind.ServiceDescriptor = 2 -> Specular.Analyzers.SourceLocationKind
+Specular.Analyzers.SpecularProviderGenerator
+Specular.Analyzers.SpecularProviderGenerator.Initialize(Microsoft.CodeAnalysis.IncrementalGeneratorInitializationContext context) -> void
+Specular.Analyzers.SpecularProviderGenerator.SpecularProviderGenerator() -> void
+static Specular.Analyzers.Configuration.AnyTypeData.operator !=(Specular.Analyzers.Configuration.AnyTypeData? left, Specular.Analyzers.Configuration.AnyTypeData? right) -> bool
+static Specular.Analyzers.Configuration.AnyTypeData.operator ==(Specular.Analyzers.Configuration.AnyTypeData? left, Specular.Analyzers.Configuration.AnyTypeData? right) -> bool
+static Specular.Analyzers.Configuration.AssemblyCollectionData.operator !=(Specular.Analyzers.Configuration.AssemblyCollectionData? left, Specular.Analyzers.Configuration.AssemblyCollectionData? right) -> bool
+static Specular.Analyzers.Configuration.AssemblyCollectionData.operator ==(Specular.Analyzers.Configuration.AssemblyCollectionData? left, Specular.Analyzers.Configuration.AssemblyCollectionData? right) -> bool
+static Specular.Analyzers.Configuration.AssemblyFilterData.operator !=(Specular.Analyzers.Configuration.AssemblyFilterData? left, Specular.Analyzers.Configuration.AssemblyFilterData? right) -> bool
+static Specular.Analyzers.Configuration.AssemblyFilterData.operator ==(Specular.Analyzers.Configuration.AssemblyFilterData? left, Specular.Analyzers.Configuration.AssemblyFilterData? right) -> bool
+static Specular.Analyzers.Configuration.AssemblyScanReportEntryData.operator !=(Specular.Analyzers.Configuration.AssemblyScanReportEntryData? left, Specular.Analyzers.Configuration.AssemblyScanReportEntryData? right) -> bool
+static Specular.Analyzers.Configuration.AssemblyScanReportEntryData.operator ==(Specular.Analyzers.Configuration.AssemblyScanReportEntryData? left, Specular.Analyzers.Configuration.AssemblyScanReportEntryData? right) -> bool
+static Specular.Analyzers.Configuration.AssignableToAnyTypeData.operator !=(Specular.Analyzers.Configuration.AssignableToAnyTypeData? left, Specular.Analyzers.Configuration.AssignableToAnyTypeData? right) -> bool
+static Specular.Analyzers.Configuration.AssignableToAnyTypeData.operator ==(Specular.Analyzers.Configuration.AssignableToAnyTypeData? left, Specular.Analyzers.Configuration.AssignableToAnyTypeData? right) -> bool
+static Specular.Analyzers.Configuration.AssignableToTypeData.operator !=(Specular.Analyzers.Configuration.AssignableToTypeData? left, Specular.Analyzers.Configuration.AssignableToTypeData? right) -> bool
+static Specular.Analyzers.Configuration.AssignableToTypeData.operator ==(Specular.Analyzers.Configuration.AssignableToTypeData? left, Specular.Analyzers.Configuration.AssignableToTypeData? right) -> bool
+static Specular.Analyzers.Configuration.GetAssemblyConfiguration.operator !=(Specular.Analyzers.Configuration.GetAssemblyConfiguration? left, Specular.Analyzers.Configuration.GetAssemblyConfiguration? right) -> bool
+static Specular.Analyzers.Configuration.GetAssemblyConfiguration.operator ==(Specular.Analyzers.Configuration.GetAssemblyConfiguration? left, Specular.Analyzers.Configuration.GetAssemblyConfiguration? right) -> bool
+static Specular.Analyzers.Configuration.ScanReportTypeData.operator !=(Specular.Analyzers.Configuration.ScanReportTypeData? left, Specular.Analyzers.Configuration.ScanReportTypeData? right) -> bool
+static Specular.Analyzers.Configuration.ScanReportTypeData.operator ==(Specular.Analyzers.Configuration.ScanReportTypeData? left, Specular.Analyzers.Configuration.ScanReportTypeData? right) -> bool
+static Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.operator !=(Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData? left, Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData? right) -> bool
+static Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.operator ==(Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData? left, Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData? right) -> bool
+static Specular.Analyzers.Configuration.TypeKindFilterData.operator !=(Specular.Analyzers.Configuration.TypeKindFilterData? left, Specular.Analyzers.Configuration.TypeKindFilterData? right) -> bool
+static Specular.Analyzers.Configuration.TypeKindFilterData.operator ==(Specular.Analyzers.Configuration.TypeKindFilterData? left, Specular.Analyzers.Configuration.TypeKindFilterData? right) -> bool
+static Specular.Analyzers.Configuration.TypeScanReportEntryData.operator !=(Specular.Analyzers.Configuration.TypeScanReportEntryData? left, Specular.Analyzers.Configuration.TypeScanReportEntryData? right) -> bool
+static Specular.Analyzers.Configuration.TypeScanReportEntryData.operator ==(Specular.Analyzers.Configuration.TypeScanReportEntryData? left, Specular.Analyzers.Configuration.TypeScanReportEntryData? right) -> bool
+static Specular.Analyzers.Configuration.WithAttributeData.operator !=(Specular.Analyzers.Configuration.WithAttributeData? left, Specular.Analyzers.Configuration.WithAttributeData? right) -> bool
+static Specular.Analyzers.Configuration.WithAttributeData.operator ==(Specular.Analyzers.Configuration.WithAttributeData? left, Specular.Analyzers.Configuration.WithAttributeData? right) -> bool
+static Specular.Analyzers.Configuration.WithAttributeStringData.operator !=(Specular.Analyzers.Configuration.WithAttributeStringData? left, Specular.Analyzers.Configuration.WithAttributeStringData? right) -> bool
+static Specular.Analyzers.Configuration.WithAttributeStringData.operator ==(Specular.Analyzers.Configuration.WithAttributeStringData? left, Specular.Analyzers.Configuration.WithAttributeStringData? right) -> bool
+static Specular.Analyzers.ResolvedSourceLocation.operator !=(Specular.Analyzers.ResolvedSourceLocation? left, Specular.Analyzers.ResolvedSourceLocation? right) -> bool
+static Specular.Analyzers.ResolvedSourceLocation.operator ==(Specular.Analyzers.ResolvedSourceLocation? left, Specular.Analyzers.ResolvedSourceLocation? right) -> bool
+static Specular.Analyzers.SourceLocation.operator !=(Specular.Analyzers.SourceLocation? left, Specular.Analyzers.SourceLocation? right) -> bool
+static Specular.Analyzers.SourceLocation.operator ==(Specular.Analyzers.SourceLocation? left, Specular.Analyzers.SourceLocation? right) -> bool
+virtual Specular.Analyzers.Configuration.AnyTypeData.<Clone>$() -> Specular.Analyzers.Configuration.AnyTypeData!
+virtual Specular.Analyzers.Configuration.AnyTypeData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.AnyTypeData.Equals(Specular.Analyzers.Configuration.AnyTypeData? other) -> bool
+virtual Specular.Analyzers.Configuration.AnyTypeData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.AssemblyCollectionData.<Clone>$() -> Specular.Analyzers.Configuration.AssemblyCollectionData!
+virtual Specular.Analyzers.Configuration.AssemblyCollectionData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.AssemblyCollectionData.Equals(Specular.Analyzers.Configuration.AssemblyCollectionData? other) -> bool
+virtual Specular.Analyzers.Configuration.AssemblyCollectionData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.AssemblyFilterData.<Clone>$() -> Specular.Analyzers.Configuration.AssemblyFilterData!
+virtual Specular.Analyzers.Configuration.AssemblyFilterData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.AssemblyFilterData.Equals(Specular.Analyzers.Configuration.AssemblyFilterData? other) -> bool
+virtual Specular.Analyzers.Configuration.AssemblyFilterData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.AssemblyScanReportEntryData.<Clone>$() -> Specular.Analyzers.Configuration.AssemblyScanReportEntryData!
+virtual Specular.Analyzers.Configuration.AssemblyScanReportEntryData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.AssemblyScanReportEntryData.Equals(Specular.Analyzers.Configuration.AssemblyScanReportEntryData? other) -> bool
+virtual Specular.Analyzers.Configuration.AssemblyScanReportEntryData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.AssignableToAnyTypeData.<Clone>$() -> Specular.Analyzers.Configuration.AssignableToAnyTypeData!
+virtual Specular.Analyzers.Configuration.AssignableToAnyTypeData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.AssignableToAnyTypeData.Equals(Specular.Analyzers.Configuration.AssignableToAnyTypeData? other) -> bool
+virtual Specular.Analyzers.Configuration.AssignableToAnyTypeData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.AssignableToTypeData.<Clone>$() -> Specular.Analyzers.Configuration.AssignableToTypeData!
+virtual Specular.Analyzers.Configuration.AssignableToTypeData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.AssignableToTypeData.Equals(Specular.Analyzers.Configuration.AssignableToTypeData? other) -> bool
+virtual Specular.Analyzers.Configuration.AssignableToTypeData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.GetAssemblyConfiguration.<Clone>$() -> Specular.Analyzers.Configuration.GetAssemblyConfiguration!
+virtual Specular.Analyzers.Configuration.GetAssemblyConfiguration.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.GetAssemblyConfiguration.Equals(Specular.Analyzers.Configuration.GetAssemblyConfiguration? other) -> bool
+virtual Specular.Analyzers.Configuration.GetAssemblyConfiguration.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.ScanReportTypeData.<Clone>$() -> Specular.Analyzers.Configuration.ScanReportTypeData!
+virtual Specular.Analyzers.Configuration.ScanReportTypeData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.ScanReportTypeData.Equals(Specular.Analyzers.Configuration.ScanReportTypeData? other) -> bool
+virtual Specular.Analyzers.Configuration.ScanReportTypeData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.<Clone>$() -> Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData!
+virtual Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.Equals(Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData? other) -> bool
+virtual Specular.Analyzers.Configuration.ServiceDescriptorScanReportEntryData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.TypeKindFilterData.<Clone>$() -> Specular.Analyzers.Configuration.TypeKindFilterData!
+virtual Specular.Analyzers.Configuration.TypeKindFilterData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.TypeKindFilterData.Equals(Specular.Analyzers.Configuration.TypeKindFilterData? other) -> bool
+virtual Specular.Analyzers.Configuration.TypeKindFilterData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.TypeScanReportEntryData.<Clone>$() -> Specular.Analyzers.Configuration.TypeScanReportEntryData!
+virtual Specular.Analyzers.Configuration.TypeScanReportEntryData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.TypeScanReportEntryData.Equals(Specular.Analyzers.Configuration.TypeScanReportEntryData? other) -> bool
+virtual Specular.Analyzers.Configuration.TypeScanReportEntryData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.WithAttributeData.<Clone>$() -> Specular.Analyzers.Configuration.WithAttributeData!
+virtual Specular.Analyzers.Configuration.WithAttributeData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.WithAttributeData.Equals(Specular.Analyzers.Configuration.WithAttributeData? other) -> bool
+virtual Specular.Analyzers.Configuration.WithAttributeData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.Configuration.WithAttributeStringData.<Clone>$() -> Specular.Analyzers.Configuration.WithAttributeStringData!
+virtual Specular.Analyzers.Configuration.WithAttributeStringData.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.Configuration.WithAttributeStringData.Equals(Specular.Analyzers.Configuration.WithAttributeStringData? other) -> bool
+virtual Specular.Analyzers.Configuration.WithAttributeStringData.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.ResolvedSourceLocation.<Clone>$() -> Specular.Analyzers.ResolvedSourceLocation!
+virtual Specular.Analyzers.ResolvedSourceLocation.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.ResolvedSourceLocation.Equals(Specular.Analyzers.ResolvedSourceLocation? other) -> bool
+virtual Specular.Analyzers.ResolvedSourceLocation.PrintMembers(System.Text.StringBuilder! builder) -> bool
+virtual Specular.Analyzers.SourceLocation.<Clone>$() -> Specular.Analyzers.SourceLocation!
+virtual Specular.Analyzers.SourceLocation.EqualityContract.get -> System.Type!
+virtual Specular.Analyzers.SourceLocation.Equals(Specular.Analyzers.SourceLocation? other) -> bool
+virtual Specular.Analyzers.SourceLocation.PrintMembers(System.Text.StringBuilder! builder) -> bool

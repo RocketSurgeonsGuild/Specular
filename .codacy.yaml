@@ -4,3 +4,8 @@
 exclude_paths:
     # Verify snapshots: generated test output, reviewed as snapshots in pull requests rather than analysed as source.
     - 'test/**/snapshots/**'
+    # API and analyzer release tracking files: written by the api-tracking hk step (Rocket.Surgery.ApiTracking.Tool) in the format
+    # Microsoft.CodeAnalysis.PublicApiAnalyzers and Microsoft.CodeAnalysis.Analyzers read, not hand-written Markdown or text.
+    - '**/PublicAPI.*.txt'
+    - '**/InternalAPI.*.txt'
+    - '**/AnalyzerReleases.*.md'

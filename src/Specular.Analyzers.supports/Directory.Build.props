@@ -8,6 +8,11 @@
         <NoWarn>NU5105;$(NoWarn)</NoWarn>
         <AssemblyName>Specular.Analyzers</AssemblyName>
         <IsPackable>false</IsPackable>
+        <!--
+            These builds compile Specular.Analyzers's sources for each supported Roslyn version; Specular.Analyzers tracks that API, so no
+            PublicAPI/InternalAPI files (or public API analyzer) here.
+        -->
+        <RocketSurgeryPublicApiAnalyzers>false</RocketSurgeryPublicApiAnalyzers>
         <NoPackageAnalysis>true</NoPackageAnalysis>
         <GenerateDocumentationFile>false</GenerateDocumentationFile>
         <TargetFramework>netstandard2.0</TargetFramework>
