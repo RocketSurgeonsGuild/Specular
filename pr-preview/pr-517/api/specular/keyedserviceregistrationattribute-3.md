@@ -1,0 +1,31 @@
+# KeyedServiceRegistrationAttribute<TService1, TService2, TService3>
+
+- Kind: `class`
+- Package: [Specular](/Specular/pr-preview/pr-517/api/specular.md)
+- Version: `0.5.1-pr.43`
+- Namespace: `Specular`
+- Target framework: `net10.0`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-517-merge.Sha.bb0d661175f7b8b98b9f25f8325412fdf082783d/src/Specular/KeyedServiceRegistrationAttribute.cs)
+- Inherits: [KeyedServiceRegistrationBaseAttribute](/Specular/pr-preview/pr-517/api/specular/keyedserviceregistrationbaseattribute.md)
+
+Attribute used to define the keyed service registration of a given type
+
+## Definition
+
+```csharp
+namespace Specular;
+
+public sealed class KeyedServiceRegistrationAttribute<TService1, TService2, TService3>
+    : Specular.KeyedServiceRegistrationBaseAttribute
+{
+    // ...
+}
+```
+
+## Remarks
+
+Constructor to specify the key and lifetime
+
+## Constructors
+
+- [KeyedServiceRegistrationAttribute(object?, ServiceLifetime)](/Specular/pr-preview/pr-517/api/specular/keyedserviceregistrationattribute-3/constructors.md#constructor-object-servicelifetime) -- Attribute used to define the keyed service registration of a given type
