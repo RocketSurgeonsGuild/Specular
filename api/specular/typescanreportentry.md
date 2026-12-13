@@ -2,10 +2,10 @@
 
 - Kind: `record`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.1-beta.34`
+- Version: `0.5.1-beta.41`
 - Namespace: `Specular.Diagnostics`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.30e7fbf2f8b3f38e8c17a6a4e14e704b03131250/src/Specular/Diagnostics/ScanDiagnostics.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.21c68367ed011837cd831f0f36642c4af991c14f/src/Specular/Diagnostics/ScanDiagnostics.cs)
 - Implements: `IEquatable<TypeScanReportEntry>`
 
 Identifies a type selected by a type scan expression.
