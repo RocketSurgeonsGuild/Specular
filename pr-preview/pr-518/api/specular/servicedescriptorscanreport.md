@@ -2,10 +2,10 @@
 
 - Kind: `record`
 - Package: [Specular](/Specular/pr-preview/pr-518/api/specular.md)
-- Version: `0.5.1-pr.43`
+- Version: `0.5.1-pr.47`
 - Namespace: `Specular.Diagnostics`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-518-merge.Sha.623ae73b83a687638df6b9965004a534aebc5dc0/src/Specular/Diagnostics/ScanDiagnostics.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-518-merge.Sha.00397694c5d5cec3197c506fe49a1f70fa96aa8e/src/Specular/Diagnostics/ScanDiagnostics.cs)
 - Implements: `IEquatable<ServiceDescriptorScanReport>`
 
 Contains the registrations produced by a service descriptor scan expression.
