@@ -2,10 +2,10 @@
 
 - Kind: `enum`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.1-beta.46`
+- Version: `0.5.2-beta.2`
 - Namespace: `Specular.Abstractions`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.af4ea489fc224788a0906cabde69c76c5b99409b/src/Specular/Abstractions/TypeKindFilter.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.2cf360c58769406fe2d15bb35b47f0db745ef90b/src/Specular/Abstractions/TypeKindFilter.cs)
 
 Enumeration for possible kinds of type symbols.
 
