@@ -2,10 +2,10 @@
 
 - Kind: `interface`
 - Package: [Specular](/Specular/pr-preview/pr-524/api/specular.md)
-- Version: `0.5.2-pr.2`
+- Version: `0.5.2-pr.4`
 - Namespace: `Specular.Abstractions`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-524-merge.Sha.261e8fa41007ca4aef59ba882ee2e434b0517d79/src/Specular/Abstractions/IReflectionTypeSelector.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-524-merge.Sha.5d28896406bdd55c0f96dc93123d597ebd675665/src/Specular/Abstractions/IReflectionTypeSelector.cs)
 - Implements: [IReflectionAssemblySelector](/Specular/pr-preview/pr-524/api/specular/ireflectionassemblyselector.md)
 
 The Compiled Implementation Type Selector
