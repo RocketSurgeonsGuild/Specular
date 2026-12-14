@@ -1,0 +1,37 @@
+# KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7> Constructors
+
+- Package: [Specular](/Specular/pr-preview/pr-524/api/specular.md)
+- Type: [KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7>](/Specular/pr-preview/pr-524/api/specular/keyedserviceregistrationattribute-7.md)
+- Kind: `Constructors`
+- Members: `1`
+
+Attribute used to define the keyed service registration of a given type
+
+<a id="constructor"></a>
+<a id="constructor-object-servicelifetime"></a>
+
+## KeyedServiceRegistrationAttribute(object?, ServiceLifetime)
+
+- Name: `Constructor(object?, ServiceLifetime)`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-524-merge.Sha.261e8fa41007ca4aef59ba882ee2e434b0517d79/src/Specular/KeyedServiceRegistrationAttribute.cs#L51)
+
+Attribute used to define the keyed service registration of a given type
+
+```csharp
+public sealed class KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, TService7>
+{
+    public KeyedServiceRegistrationAttribute<TService1, TService2, TService3, TService4, TService5, TService6, KeyedServiceRegistrationAttribute(object? key, ServiceLifetime lifetime)
+    {
+        // ...
+    }
+}
+```
+
+## Parameters
+
+- `key` (`object?`)
+- `lifetime` (`ServiceLifetime`)
+
+## Remarks
+
+Constructor to specify the key and lifetime
