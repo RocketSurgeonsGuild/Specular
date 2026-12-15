@@ -2,10 +2,10 @@
 
 - Kind: `interface`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.2-beta.5`
+- Version: `0.5.2-beta.9`
 - Namespace: `Specular.Abstractions`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.f0c0dfdf90b17c97f448940eb72ff4cefeddcccc/src/Specular/Abstractions/IServiceLifetimeSelector.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.6e469bc73a748d2645e0167cdccf00bdc4829a5f/src/Specular/Abstractions/IServiceLifetimeSelector.cs)
 - Implements: [IServiceTypeSelector](/Specular/api/specular/iservicetypeselector.md)
 
 The Compiled Lifetime Selector
