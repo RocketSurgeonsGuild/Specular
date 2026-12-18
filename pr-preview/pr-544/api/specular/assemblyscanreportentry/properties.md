@@ -1,0 +1,21 @@
+# AssemblyScanReportEntry Properties
+
+- Package: [Specular](/Specular/pr-preview/pr-544/api/specular.md)
+- Type: [AssemblyScanReportEntry](/Specular/pr-preview/pr-544/api/specular/assemblyscanreportentry.md)
+- Kind: `Properties`
+- Members: `1`
+
+Identifies an assembly selected by an assembly scan expression.
+
+<a id="assemblyname"></a>
+
+## AssemblyName
+
+- Name: `AssemblyName`
+- Modifiers: `get; init`
+- Returns: `string`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-544-merge.Sha.76281d84bacd32471856c70595aeb2c3b6851a90/src/Specular/Diagnostics/ScanDiagnostics.cs)
+
+```csharp
+public string AssemblyName { get; init; }
+```
