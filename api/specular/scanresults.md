@@ -2,10 +2,10 @@
 
 - Kind: `record`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.2-beta.17`
+- Version: `0.5.2-beta.19`
 - Namespace: `Specular.Diagnostics`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.2b58b48c29de7f0f6fee0a22fa50d270f625197f/src/Specular/Diagnostics/ScanDiagnostics.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.3f6300cd8be7909a15c541bf9341a013ff8cbdc0/src/Specular/Diagnostics/ScanDiagnostics.cs)
 - Implements: `IEquatable<ScanResults>`
 
 Contains the compile-time results for all Specular scans in an assembly.
