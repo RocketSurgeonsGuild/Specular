@@ -14,7 +14,7 @@ Defines the lifetime that should be used service registrations created using the
 - Name: `Lifetime`
 - Modifiers: `get`
 - Returns: `ServiceLifetime`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.56f894a99b552af1ffda8c6f543c6b179ad043ce/src/Specular/RegistrationLifetimeAttribute.cs#L20)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.32c395df241ace11a16a31b6b0e394379d527c72/src/Specular/RegistrationLifetimeAttribute.cs#L20)
 
 The lifetime
 
