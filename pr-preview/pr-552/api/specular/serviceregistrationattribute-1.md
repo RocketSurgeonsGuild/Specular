@@ -1,0 +1,31 @@
+# ServiceRegistrationAttribute<TService>
+
+- Kind: `class`
+- Package: [Specular](/Specular/pr-preview/pr-552/api/specular.md)
+- Version: `0.5.2-pr.29`
+- Namespace: `Specular`
+- Target framework: `net10.0`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-552-merge.Sha.2e8f27c4d5386aeed8fae291ad779771c4c806e3/src/Specular/ServiceRegistrationAttribute.cs)
+- Inherits: [ServiceRegistrationBaseAttribute](/Specular/pr-preview/pr-552/api/specular/serviceregistrationbaseattribute.md)
+
+Attribute used to define the service registration of a given type
+
+## Definition
+
+```csharp
+namespace Specular;
+
+public sealed class ServiceRegistrationAttribute<TService>
+    : Specular.ServiceRegistrationBaseAttribute
+{
+    // ...
+}
+```
+
+## Remarks
+
+Constructor to specify the lifetime
+
+## Constructors
+
+- [ServiceRegistrationAttribute(ServiceLifetime)](/Specular/pr-preview/pr-552/api/specular/serviceregistrationattribute-1/constructors.md#constructor-servicelifetime) -- Attribute used to define the service registration of a given type
