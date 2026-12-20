@@ -2,10 +2,10 @@
 
 - Kind: `class`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.2-beta.29`
+- Version: `0.5.2-beta.30`
 - Namespace: `Specular`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.838b43bb74a7b54a9c87da9d4ce8166bde605b5a/src/Specular/ServiceRegistrationAttribute.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.ba3dcb01bacdd3c43ccd530b92bee0161ef1fa1e/src/Specular/ServiceRegistrationAttribute.cs)
 - Inherits: [ServiceRegistrationBaseAttribute](/Specular/api/specular/serviceregistrationbaseattribute.md)
 
 Attribute used to define the service registration of a given type
