@@ -2,10 +2,10 @@
 
 - Kind: `interface`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.2-beta.31`
+- Version: `0.5.2-beta.32`
 - Namespace: `Specular.Abstractions`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.28d5f3673aed9499db7fbc8e1a39b825468dae89/src/Specular/Abstractions/IServiceDescriptorAssemblySelector.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.a69c5a8930f8cbdaaa067fd7a6e30e7595fae652/src/Specular/Abstractions/IServiceDescriptorAssemblySelector.cs)
 
 The compiled assembly selector
 
