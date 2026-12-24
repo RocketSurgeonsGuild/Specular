@@ -1,0 +1,47 @@
+# AssemblyScanReport Properties
+
+- Package: [Specular](/Specular/pr-preview/pr-562/api/specular.md)
+- Type: [AssemblyScanReport](/Specular/pr-preview/pr-562/api/specular/assemblyscanreport.md)
+- Kind: `Properties`
+- Members: `3`
+
+Contains the result of an assembly scan expression.
+
+<a id="entries"></a>
+
+## Entries
+
+- Name: `Entries`
+- Modifiers: `get; init`
+- Returns: `ImmutableList<AssemblyScanReportEntry>`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-562-merge.Sha.85dcc5d4455aaa698f70951e447b8840c4529120/src/Specular/Diagnostics/ScanDiagnostics.cs)
+
+```csharp
+public ImmutableList<AssemblyScanReportEntry> Entries { get; init; }
+```
+
+<a id="sourceassemblyname"></a>
+
+## SourceAssemblyName
+
+- Name: `SourceAssemblyName`
+- Modifiers: `get; init`
+- Returns: `string`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-562-merge.Sha.85dcc5d4455aaa698f70951e447b8840c4529120/src/Specular/Diagnostics/ScanDiagnostics.cs)
+
+```csharp
+public string SourceAssemblyName { get; init; }
+```
+
+<a id="sourceexpression"></a>
+
+## SourceExpression
+
+- Name: `SourceExpression`
+- Modifiers: `get; init`
+- Returns: `string`
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.pull-562-merge.Sha.85dcc5d4455aaa698f70951e447b8840c4529120/src/Specular/Diagnostics/ScanDiagnostics.cs)
+
+```csharp
+public string SourceExpression { get; init; }
+```
