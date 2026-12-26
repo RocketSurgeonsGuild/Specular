@@ -2,10 +2,10 @@
 
 - Kind: `enum`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.2-beta.40`
+- Version: `0.5.2-beta.41`
 - Namespace: `Specular.Abstractions`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.df56fe26b24fc725e1862076059fb989eb9ecde8/src/Specular/Abstractions/TypeInfoFilter.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.cb52e83105034153bab81e477b94e0d71954db18/src/Specular/Abstractions/TypeInfoFilter.cs)
 
 Enumeration for possible type information filters.
 
