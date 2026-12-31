@@ -66,28 +66,28 @@
 <p>Specular’s generator finds that call during compilation, evaluates the selector expression against the Roslyn symbol graph, and emits a concrete implementation that returns the pre-computed results directly. No reflection, no startup cost, and full AOT/trimming compatibility.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="the-three-syntax-providers">The Three Syntax Providers</h2><a class="sl-anchor-link" href="#the-three-syntax-providers"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “The Three Syntax Providers”</span></a></div>
 <p><code dir="auto">SpecularProviderGenerator</code> (in <code dir="auto">CompiledTypeProviderGenerator.cs</code>) registers three distinct syntax providers during <code dir="auto">Initialize</code>, one for each method on <code dir="auto">ISpecularProvider</code>:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Syntax Provider</th><th>Handles</th></tr></thead><tbody><tr><td><code dir="auto">AssemblyCollection</code></td><td><code dir="auto">provider.GetAssemblies(…)</code> call sites</td></tr><tr><td><code dir="auto">ReflectionCollection</code></td><td><code dir="auto">provider.GetTypes(…)</code> call sites</td></tr><tr><td><code dir="auto">ServiceDescriptorCollection</code></td><td><code dir="auto">provider.Scan(…)</code> call sites</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Syntax Provider</th>
+<th>Handles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">AssemblyCollection</code></td>
+<td><code dir="auto">provider.GetAssemblies(…)</code> call sites</td>
+</tr>
+<tr>
+<td><code dir="auto">ReflectionCollection</code></td>
+<td><code dir="auto">provider.GetTypes(…)</code> call sites</td>
+</tr>
+<tr>
+<td><code dir="auto">ServiceDescriptorCollection</code></td>
+<td><code dir="auto">provider.Scan(…)</code> call sites</td>
+</tr>
+</tbody>
+</table>
 <p>Each provider scans the syntax tree for its corresponding method invocation, extracts the selector expression, and passes it downstream for resolution.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="call-site-detection">Call Site Detection</h2><a class="sl-anchor-link" href="#call-site-detection"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Call Site Detection”</span></a></div>
 <p>Each <code dir="auto">ISpecularProvider</code> method carries hidden compiler-injected parameters:</p>

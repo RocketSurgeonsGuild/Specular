@@ -69,28 +69,28 @@ uses them, so walking them again on every build is wasted work, and in a large s
 <p>The file is written and read by the <a href="../../guide/scanning-from-your-generator/"><code dir="auto">Specular.Scanning</code></a> library that Specular’s
 generator is built on, under the consumer id <code dir="auto">SpecularProvider</code>. It holds three kinds of entry, each stored per referenced
 assembly:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Entry</th><th>What it holds</th></tr></thead><tbody><tr><td>Scan results</td><td>For each selector’s assembly and type filters, the types they matched in the assembly. Keyed by the request’s <a href="../scan-cache-file/#shape">cache key</a>.</td></tr><tr><td><code dir="auto">requests</code></td><td>The selectors a referenced assembly carries for its consumers: Specular records each library’s own <code dir="auto">GetTypes</code> and <code dir="auto">Scan</code> calls on the library as <code dir="auto">[assembly: AssemblyMetadata]</code>, and re-runs them against the consuming project. Decoding those attributes is cached here, even when there are none.</td></tr><tr><td><code dir="auto">sources/&#x3C;key></code></td><td>The code a call site generated for the assembly. The key hashes the whole call-site location, the request it resolved to, and whether the build targets Native AOT, so two identical call sites in different projects never share an entry.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Entry</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scan results</td>
+<td>For each selector’s assembly and type filters, the types they matched in the assembly. Keyed by the request’s <a href="../scan-cache-file/#shape">cache key</a>.</td>
+</tr>
+<tr>
+<td><code dir="auto">requests</code></td>
+<td>The selectors a referenced assembly carries for its consumers: Specular records each library’s own <code dir="auto">GetTypes</code> and <code dir="auto">Scan</code> calls on the library as <code dir="auto">[assembly: AssemblyMetadata]</code>, and re-runs them against the consuming project. Decoding those attributes is cached here, even when there are none.</td>
+</tr>
+<tr>
+<td><code dir="auto">sources/&#x3C;key></code></td>
+<td>The code a call site generated for the assembly. The key hashes the whole call-site location, the request it resolved to, and whether the build targets Native AOT, so two identical call sites in different projects never share an entry.</td>
+</tr>
+</tbody>
+</table>
 <p>Generated code that reported diagnostics is never cached, so diagnostics always come from a fresh run.</p>
 <p>The file’s layout is described in <a href="../scan-cache-file/">The scan cache file</a>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="when-an-entry-is-used">When an entry is used</h2><a class="sl-anchor-link" href="#when-an-entry-is-used"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “When an entry is used”</span></a></div>
@@ -115,32 +115,32 @@ by name. Nothing needs configuring.</p>
 </div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#C792EA;--1:#8844AE">Note</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">over</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C5E478;--1:#3B61B0">App</span><span style="--0:#C792EA;--1:#8844AE">,</span><span style="--0:#C5E478;--1:#3B61B0">Cache</span><span style="--0:#C792EA;--1:#8844AE">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">App changes, Lib doesn't</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#C5E478;--1:#3B61B0">Cache</span><span style="--0:#C792EA;--1:#8844AE">->></span><span style="--0:#C5E478;--1:#3B61B0">App</span><span style="--0:#C792EA;--1:#8844AE">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">Fed back as an additional file</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#C5E478;--1:#3B61B0">App</span><span style="--0:#C792EA;--1:#8844AE">->></span><span style="--0:#C5E478;--1:#3B61B0">App</span><span style="--0:#C792EA;--1:#8844AE">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">Lib's MVID matches: reuse its entries, walk only App's own types</span></div></div><div class="ec-line"><div class="code">
 </div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#C792EA;--1:#8844AE">Note</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">over</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C5E478;--1:#3B61B0">Lib</span><span style="--0:#C792EA;--1:#8844AE">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">Lib changes and is rebuilt (new MVID)</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#C5E478;--1:#3B61B0">Cache</span><span style="--0:#C792EA;--1:#8844AE">->></span><span style="--0:#C5E478;--1:#3B61B0">App</span><span style="--0:#C792EA;--1:#8844AE">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">Fed back as an additional file</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#C5E478;--1:#3B61B0">App</span><span style="--0:#C792EA;--1:#8844AE">->></span><span style="--0:#C5E478;--1:#3B61B0">App</span><span style="--0:#C792EA;--1:#8844AE">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">MVID differs: entries miss, walk Lib again</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#C5E478;--1:#3B61B0">App</span><span style="--0:#C792EA;--1:#8844AE">->></span><span style="--0:#C5E478;--1:#3B61B0">Cache</span><span style="--0:#C792EA;--1:#8844AE">:</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">Save the new entries</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="sequenceDiagram    participant Lib as Lib (referenced)    participant App as App build    participant Cache as App/obj/ctp/SpecularProvider.ctpjson    Note over App,Cache: First build    App->>Lib: Walk Lib&#x27;s types for each selector    App->>Cache: Save scan results, requests and generated code, keyed by Lib&#x27;s MVID    Note over App,Cache: App changes, Lib doesn&#x27;t    Cache->>App: Fed back as an additional file    App->>App: Lib&#x27;s MVID matches: reuse its entries, walk only App&#x27;s own types    Note over Lib: Lib changes and is rebuilt (new MVID)    Cache->>App: Fed back as an additional file    App->>App: MVID differs: entries miss, walk Lib again    App->>Cache: Save the new entries"><div></div></button></div></figure></div>
 <div class="sl-heading-wrapper level-h2"><h2 id="failure-modes">Failure modes</h2><a class="sl-anchor-link" href="#failure-modes"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Failure modes”</span></a></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Situation</th><th>Behaviour</th></tr></thead><tbody><tr><td>The file is missing, empty, corrupt, or from another format version</td><td>Treated as empty: every referenced assembly is walked and the file rewritten.</td></tr><tr><td>A referenced assembly changed since the entry was written</td><td>Its entries miss and it is walked again.</td></tr><tr><td>The file can’t be written (read-only <code dir="auto">obj/</code>, IO error)</td><td>Ignored; the build succeeds and the next build walks again.</td></tr><tr><td>The build runs outside MSBuild (no <code dir="auto">IntermediateOutputPath</code>)</td><td>Nothing is written.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Behaviour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The file is missing, empty, corrupt, or from another format version</td>
+<td>Treated as empty: every referenced assembly is walked and the file rewritten.</td>
+</tr>
+<tr>
+<td>A referenced assembly changed since the entry was written</td>
+<td>Its entries miss and it is walked again.</td>
+</tr>
+<tr>
+<td>The file can’t be written (read-only <code dir="auto">obj/</code>, IO error)</td>
+<td>Ignored; the build succeeds and the next build walks again.</td>
+</tr>
+<tr>
+<td>The build runs outside MSBuild (no <code dir="auto">IntermediateOutputPath</code>)</td>
+<td>Nothing is written.</td>
+</tr>
+</tbody>
+</table>
 <p>In every case the build produces the same output as an uncached build: the cache only saves work.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="specularhashattribute"><code dir="auto">SpecularHashAttribute</code></h2><a class="sl-anchor-link" href="#specularhashattribute"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “SpecularHashAttribute”</span></a></div>
 <p>Specular still stamps each assembly it generates for with <code dir="auto">[assembly: SpecularHashAttribute("…")]</code>, a hash of the generated

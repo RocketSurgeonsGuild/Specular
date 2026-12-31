@@ -73,32 +73,32 @@
 <p><strong>Why it matters:</strong> The generator keys every generated scan result to the <em>text</em> of the selector lambda at its call site. When the lambda changes (e.g. you add <code dir="auto">.AssignableTo&#x3C;INewService>()</code>), the hash changes, and the generator produces new output. Call sites that share the same expression text share the same generated result.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="instance-methods">Instance Methods</h2><a class="sl-anchor-link" href="#instance-methods"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Instance Methods”</span></a></div>
 <p>All three scanning methods share the same hidden caller-info parameters:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Parameter</th><th>Attribute</th><th>Purpose</th></tr></thead><tbody><tr><td><code dir="auto">lineNumber</code></td><td><code dir="auto">[CallerLineNumber]</code></td><td>Line number of the call site</td></tr><tr><td><code dir="auto">filePath</code></td><td><code dir="auto">[CallerFilePath]</code></td><td>File path of the call site</td></tr><tr><td><code dir="auto">argumentExpression</code></td><td><code dir="auto">[CallerArgumentExpression]</code></td><td>Text of the selector argument</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Attribute</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">lineNumber</code></td>
+<td><code dir="auto">[CallerLineNumber]</code></td>
+<td>Line number of the call site</td>
+</tr>
+<tr>
+<td><code dir="auto">filePath</code></td>
+<td><code dir="auto">[CallerFilePath]</code></td>
+<td>File path of the call site</td>
+</tr>
+<tr>
+<td><code dir="auto">argumentExpression</code></td>
+<td><code dir="auto">[CallerArgumentExpression]</code></td>
+<td>Text of the selector argument</td>
+</tr>
+</tbody>
+</table>
 <p>The compiler fills these in automatically. <strong>Do not pass them explicitly.</strong> The generator uses all three together to locate the exact call site and associate it with the generated output.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="getassemblies"><code dir="auto">GetAssemblies</code></h3><a class="sl-anchor-link" href="#getassemblies"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “GetAssemblies”</span></a></div>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="csharp"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">IEnumerable&#x3C;Assembly> </span><span style="--0:#82AAFF;--1:#3B61B0">GetAssemblies</span><span style="--0:#D6DEEB;--1:#403F53">(</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">Action&#x3C;IReflectionAssemblySelector> action,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">[CallerLineNumber] </span><span style="--0:#C792EA;--1:#8844AE">int</span><span style="--0:#D6DEEB;--1:#403F53"> lineNumber </span><span style="--0:#C792EA;--1:#8844AE">=</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#F78C6C;--1:#AA0982">0</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">[CallerFilePath] </span><span style="--0:#C792EA;--1:#8844AE">string</span><span style="--0:#D6DEEB;--1:#403F53"> filePath </span><span style="--0:#C792EA;--1:#8844AE">=</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">""</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">[CallerArgumentExpression(</span><span style="--0:#7FDBCA;--1:#096E72">nameof</span><span style="--0:#D6DEEB;--1:#403F53">(action))] </span><span style="--0:#C792EA;--1:#8844AE">string</span><span style="--0:#D6DEEB;--1:#403F53"> argumentExpression </span><span style="--0:#C792EA;--1:#8844AE">=</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#D9F5DD;--1:#111111">""</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">);</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="IEnumerable<Assembly> GetAssemblies(    Action<IReflectionAssemblySelector> action,    [CallerLineNumber] int lineNumber = 0,    [CallerFilePath] string filePath = &#x22;&#x22;,    [CallerArgumentExpression(nameof(action))] string argumentExpression = &#x22;&#x22;);"><div></div></button></div></figure></div>

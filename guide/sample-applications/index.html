@@ -68,36 +68,36 @@ anything</strong> — that is the whole point of a compile-time provider.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="the-three-libraries">The three libraries</h2><a class="sl-anchor-link" href="#the-three-libraries"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “The three libraries”</span></a></div>
 <p>Each library is a plain class library that references <code dir="auto">Specular</code>. Collectively they cover
 interface-matching <strong>and</strong> attribute-based registration, three lifetimes, and one opt-out type.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Library</th><th>Style</th><th>Lifetime(s)</th><th>Notable</th></tr></thead><tbody><tr><td><code dir="auto">Specular.Samples.Catalog</code></td><td>interface-matching</td><td>Singleton</td><td><code dir="auto">IXxxService</code> → <code dir="auto">XxxService</code></td></tr><tr><td><code dir="auto">Specular.Samples.Notifications</code></td><td>attribute (<code dir="auto">[ServiceRegistration]</code>)</td><td>Transient (<code dir="auto">AsSelf</code>)</td><td>generic + non-generic attribute</td></tr><tr><td><code dir="auto">Specular.Samples.Diagnostics</code></td><td>interface-matching</td><td>Scoped</td><td>one <code dir="auto">[ExcludeFromSampleScan]</code> opt-out</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Library</th>
+<th>Style</th>
+<th>Lifetime(s)</th>
+<th>Notable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">Specular.Samples.Catalog</code></td>
+<td>interface-matching</td>
+<td>Singleton</td>
+<td><code dir="auto">IXxxService</code> → <code dir="auto">XxxService</code></td>
+</tr>
+<tr>
+<td><code dir="auto">Specular.Samples.Notifications</code></td>
+<td>attribute (<code dir="auto">[ServiceRegistration]</code>)</td>
+<td>Transient (<code dir="auto">AsSelf</code>)</td>
+<td>generic + non-generic attribute</td>
+</tr>
+<tr>
+<td><code dir="auto">Specular.Samples.Diagnostics</code></td>
+<td>interface-matching</td>
+<td>Scoped</td>
+<td>one <code dir="auto">[ExcludeFromSampleScan]</code> opt-out</td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h2"><h2 id="how-a-host-scans-them">How a host scans them</h2><a class="sl-anchor-link" href="#how-a-host-scans-them"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “How a host scans them”</span></a></div>
 <p>A host calls <code dir="auto">provider.Scan(services, selector)</code> once per library. Each selector is <strong>hashed at the
 call site</strong> and resolved by the source generator at build time into concrete registrations — there is
@@ -118,84 +118,84 @@ discovered set — the host asserts its absence.</p>
 <a href="https://github.com/RocketSurgeonsGuild/Specular/tree/main/samples/hosts/Shared/SampleScan.cs"><code dir="auto">samples/hosts/Shared/SampleScan.cs</code></a>,
 linked into each project so that each host’s own generator resolves them, and compares the result with a hard-coded
 <strong>expected service set</strong>. Each prints a <code dir="auto">SPECULAR-SAMPLE: MATCH …</code> (or <code dir="auto">MISMATCH …</code>) line.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Host</th><th>Kind</th><th>Heads</th><th>Proves</th></tr></thead><tbody><tr><td><code dir="auto">Specular.Samples.Console</code></td><td>console</td><td>net10.0, net11.0</td><td>exits non-zero on mismatch; zero-warning Native AOT publish</td></tr><tr><td><code dir="auto">Specular.Samples.Web</code></td><td>ASP.NET minimal API</td><td>net10.0, net11.0</td><td>fail-fast at startup on mismatch; <code dir="auto">/services</code> lists discovery; Native AOT</td></tr><tr><td><code dir="auto">Specular.Samples.BlazorWasm</code></td><td>Blazor WebAssembly</td><td>net10.0, net11.0</td><td>scanning in the browser, incl. the net11.0 browser-wasm (no runtime async) build</td></tr><tr><td><code dir="auto">Specular.Samples.Uno</code></td><td>Uno Platform (Skia renderer)</td><td>net11.0 desktop, WebAssembly, Android, iOS</td><td>scanning in an Uno app on every Uno head</td></tr><tr><td><code dir="auto">Specular.Samples.Maui</code></td><td>.NET MAUI</td><td>net10.0/net11.0 Android, iOS, Mac Catalyst, Windows</td><td>scanning in a MAUI app, including the per-RID mobile heads</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Host</th>
+<th>Kind</th>
+<th>Heads</th>
+<th>Proves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">Specular.Samples.Console</code></td>
+<td>console</td>
+<td>net10.0, net11.0</td>
+<td>exits non-zero on mismatch; zero-warning Native AOT publish</td>
+</tr>
+<tr>
+<td><code dir="auto">Specular.Samples.Web</code></td>
+<td>ASP.NET minimal API</td>
+<td>net10.0, net11.0</td>
+<td>fail-fast at startup on mismatch; <code dir="auto">/services</code> lists discovery; Native AOT</td>
+</tr>
+<tr>
+<td><code dir="auto">Specular.Samples.BlazorWasm</code></td>
+<td>Blazor WebAssembly</td>
+<td>net10.0, net11.0</td>
+<td>scanning in the browser, incl. the net11.0 browser-wasm (no runtime async) build</td>
+</tr>
+<tr>
+<td><code dir="auto">Specular.Samples.Uno</code></td>
+<td>Uno Platform (Skia renderer)</td>
+<td>net11.0 desktop, WebAssembly, Android, iOS</td>
+<td>scanning in an Uno app on every Uno head</td>
+</tr>
+<tr>
+<td><code dir="auto">Specular.Samples.Maui</code></td>
+<td>.NET MAUI</td>
+<td>net10.0/net11.0 Android, iOS, Mac Catalyst, Windows</td>
+<td>scanning in a MAUI app, including the per-RID mobile heads</td>
+</tr>
+</tbody>
+</table>
 <p>The Uno and MAUI hosts need .NET workloads for most heads, so <code dir="auto">Specular.slnx</code> doesn’t build them; pick heads with
 <code dir="auto">SpecularSampleTargetFrameworks</code> (<code dir="auto">;</code> escaped as <code dir="auto">%3B</code> on the command line):</p>
 <div class="expressive-code"><figure class="frame is-terminal not-content"><figcaption class="header"><span class="title"></span><span class="sr-only">Terminal window</span></figcaption><pre data-language="bash"><code><div class="ec-line"><div class="code"><span style="--0:#82AAFF;--1:#3B61B0">dotnet</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">build</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">samples/hosts/Specular.Samples.Maui</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">-p:SpecularSampleTargetFrameworks=net10.0-android%3Bnet11.0-android</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="dotnet build samples/hosts/Specular.Samples.Maui -p:SpecularSampleTargetFrameworks=net10.0-android%3Bnet11.0-android"><div></div></button></div></figure></div>
 <div class="sl-heading-wrapper level-h2"><h2 id="how-ci-checks-them">How CI checks them</h2><a class="sl-anchor-link" href="#how-ci-checks-them"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “How CI checks them”</span></a></div>
 <p>The <strong>Samples</strong> workflow (<code dir="auto">.github/workflows/samples.yml</code>) runs on Linux, macOS and Windows. On each OS it builds the hosts,
 runs them, and checks for the <code dir="auto">MATCH</code> line with <a href="https://github.com/RocketSurgeonsGuild/Specular/tree/main/samples/smoke.mjs"><code dir="auto">samples/smoke.mjs</code></a>:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Host</th><th>Checked at runtime</th><th>Build only</th></tr></thead><tbody><tr><td>Console, Web</td><td>Native AOT binaries on every OS (Web: <code dir="auto">GET /</code> must report the match)</td><td></td></tr><tr><td>Blazor WebAssembly</td><td>published app in headless Chrome on every OS (the browser console must log the match)</td><td></td></tr><tr><td>Uno</td><td>desktop head on every OS (<code dir="auto">SPECULAR_SAMPLE_SMOKE=1</code> exits before a window opens); WebAssembly head in headless Chrome</td><td>Android, iOS</td></tr><tr><td>MAUI</td><td>Mac Catalyst head (<code dir="auto">SPECULAR_SAMPLE_SMOKE=1</code> exits before UIKit starts)</td><td>Android, iOS, Windows</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Host</th>
+<th>Checked at runtime</th>
+<th>Build only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Console, Web</td>
+<td>Native AOT binaries on every OS (Web: <code dir="auto">GET /</code> must report the match)</td>
+<td></td>
+</tr>
+<tr>
+<td>Blazor WebAssembly</td>
+<td>published app in headless Chrome on every OS (the browser console must log the match)</td>
+<td></td>
+</tr>
+<tr>
+<td>Uno</td>
+<td>desktop head on every OS (<code dir="auto">SPECULAR_SAMPLE_SMOKE=1</code> exits before a window opens); WebAssembly head in headless Chrome</td>
+<td>Android, iOS</td>
+</tr>
+<tr>
+<td>MAUI</td>
+<td>Mac Catalyst head (<code dir="auto">SPECULAR_SAMPLE_SMOKE=1</code> exits before UIKit starts)</td>
+<td>Android, iOS, Windows</td>
+</tr>
+</tbody>
+</table>
 <p>To run the same check locally:</p>
 <div class="expressive-code"><figure class="frame is-terminal not-content"><figcaption class="header"><span class="title"></span><span class="sr-only">Terminal window</span></figcaption><pre data-language="bash"><code><div class="ec-line"><div class="code"><span style="--0:#82AAFF;--1:#3B61B0">node</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">samples/smoke.mjs</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">exe</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">--</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">samples/hosts/Specular.Samples.Console/bin/Debug/net10.0/Specular.Samples.Console</span></div></div><div class="ec-line"><div class="code"><span style="--0:#82AAFF;--1:#3B61B0">node</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">samples/smoke.mjs</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">browser</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">samples/hosts/Specular.Samples.BlazorWasm/bin/Release/net10.0/publish/wwwroot</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="node samples/smoke.mjs exe -- samples/hosts/Specular.Samples.Console/bin/Debug/net10.0/Specular.Samples.Consolenode samples/smoke.mjs browser samples/hosts/Specular.Samples.BlazorWasm/bin/Release/net10.0/publish/wwwroot"><div></div></button></div></figure></div></div><footer class="sl-flex" data-astro-cid-4lgc5zir><div class="meta sl-flex" data-astro-cid-4lgc5zir></div><div class="pagination-links print:hidden" dir="ltr" data-astro-cid-3qrsqfg4><a href="/Specular/guide/quickstart/" rel="prev" data-astro-cid-3qrsqfg4><svg data-astro-cid-3qrsqfg4="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-rzqvgln5><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg><span data-astro-cid-3qrsqfg4>Previous<br data-astro-cid-3qrsqfg4><span class="link-title" data-astro-cid-3qrsqfg4>Quickstart</span></span></a><a href="/Specular/guide/scanning-from-your-generator/" rel="next" data-astro-cid-3qrsqfg4><svg data-astro-cid-3qrsqfg4="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1.5rem;" data-astro-cid-rzqvgln5><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg><span data-astro-cid-3qrsqfg4>Next<br data-astro-cid-3qrsqfg4><span class="link-title" data-astro-cid-3qrsqfg4>Scanning from your own generator</span></span></a></div></footer></div></div></main></div></div></div></div></body></html>

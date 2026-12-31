@@ -67,27 +67,27 @@ for referenced assemblies are cached: in memory while the IDE edits the project,
 <code dir="auto">Specular</code> itself; see the <a href="../quickstart/">Quickstart</a>.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="choosing-a-package">Choosing a package</h2><a class="sl-anchor-link" href="#choosing-a-package"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Choosing a package”</span></a></div>
 <p>The library ships in two forms with the same code and API, in the <code dir="auto">Specular.Scanning</code> namespace.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Package</th><th>What your generator gets</th><th>Choose it when</th></tr></thead><tbody><tr><td><code dir="auto">Specular.Scanning</code></td><td>A compile reference to <code dir="auto">Specular.Scanning.dll</code>, which is packed beside it.</td><td>You want the simplest setup. This is the default.</td></tr><tr><td><code dir="auto">Specular.Scanning.Sources</code></td><td>The library’s <code dir="auto">.cs</code> files compiled into your generator as <code dir="auto">internal</code> types.</td><td>You don’t want a second assembly loaded beside your generator, or you need to be sure no other generator’s copy can clash with yours.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Package</th>
+<th>What your generator gets</th>
+<th>Choose it when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">Specular.Scanning</code></td>
+<td>A compile reference to <code dir="auto">Specular.Scanning.dll</code>, which is packed beside it.</td>
+<td>You want the simplest setup. This is the default.</td>
+</tr>
+<tr>
+<td><code dir="auto">Specular.Scanning.Sources</code></td>
+<td>The library’s <code dir="auto">.cs</code> files compiled into your generator as <code dir="auto">internal</code> types.</td>
+<td>You don’t want a second assembly loaded beside your generator, or you need to be sure no other generator’s copy can clash with yours.</td>
+</tr>
+</tbody>
+</table>
 <p>With the DLL package, every generator that uses the library ships its own <code dir="auto">Specular.Scanning.dll</code>. Two generators built
 against different versions then rely on the compiler loading each package’s analyzers in a separate load context, which
 compilers running on .NET do. The Sources package avoids the question: there is no separate assembly to load. Specular’s own
@@ -181,116 +181,116 @@ values as Specular’s.</li>
 <li><strong><code dir="auto">Where(CustomTypeFilter)</code></strong> adds a filter of your own. See <a href="#custom-filters">Custom filters</a>.</li>
 </ul>
 <div class="sl-heading-wrapper level-h3"><h3 id="assembly-selection">Assembly selection</h3><a class="sl-anchor-link" href="#assembly-selection"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Assembly selection”</span></a></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Specular (runtime)</th><th>Specular.Scanning</th></tr></thead><tbody><tr><td><code dir="auto">EntryAssembly()</code></td><td><code dir="auto">EntryAssembly()</code></td></tr><tr><td><code dir="auto">FromAssemblies()</code></td><td><code dir="auto">FromAssemblies()</code></td></tr><tr><td><code dir="auto">FromAssemblyOf&#x3C;T>()</code>, <code dir="auto">FromAssemblyOf(Type)</code></td><td><code dir="auto">FromAssemblyOf(ITypeSymbol)</code>, <code dir="auto">FromAssembly(IAssemblySymbol)</code>, <code dir="auto">FromAssembly(string)</code></td></tr><tr><td><code dir="auto">NotFromAssemblyOf&#x3C;T>()</code>, <code dir="auto">NotFromAssemblyOf(Type)</code></td><td><code dir="auto">NotFromAssemblyOf(ITypeSymbol)</code>, <code dir="auto">NotFromAssembly(IAssemblySymbol)</code>, <code dir="auto">NotFromAssembly(string)</code></td></tr><tr><td><code dir="auto">DependenciesFromAssemblyOf&#x3C;T>()</code>, <code dir="auto">(Type)</code></td><td><code dir="auto">DependenciesFromAssemblyOf(ITypeSymbol)</code>, <code dir="auto">DependenciesFromAssembly(IAssemblySymbol)</code>, <code dir="auto">(string)</code></td></tr><tr><td><code dir="auto">IncludeSystemAssemblies()</code></td><td><code dir="auto">IncludeSystemAssemblies()</code></td></tr><tr><td><code dir="auto">GetTypes()</code>, <code dir="auto">GetTypes(bool publicOnly)</code></td><td><code dir="auto">GetTypes()</code>, <code dir="auto">GetTypes(bool publicOnly)</code></td></tr><tr><td><code dir="auto">GetTypes(Action&#x3C;ITypeFilter>)</code>, <code dir="auto">(bool, Action&#x3C;…>)</code></td><td><code dir="auto">GetTypes(Action&#x3C;ITypeSymbolFilter>)</code>, <code dir="auto">GetTypes(bool, Action&#x3C;ITypeSymbolFilter>)</code></td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Specular (runtime)</th>
+<th>Specular.Scanning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">EntryAssembly()</code></td>
+<td><code dir="auto">EntryAssembly()</code></td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblies()</code></td>
+<td><code dir="auto">FromAssemblies()</code></td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblyOf&#x3C;T>()</code>, <code dir="auto">FromAssemblyOf(Type)</code></td>
+<td><code dir="auto">FromAssemblyOf(ITypeSymbol)</code>, <code dir="auto">FromAssembly(IAssemblySymbol)</code>, <code dir="auto">FromAssembly(string)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">NotFromAssemblyOf&#x3C;T>()</code>, <code dir="auto">NotFromAssemblyOf(Type)</code></td>
+<td><code dir="auto">NotFromAssemblyOf(ITypeSymbol)</code>, <code dir="auto">NotFromAssembly(IAssemblySymbol)</code>, <code dir="auto">NotFromAssembly(string)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">DependenciesFromAssemblyOf&#x3C;T>()</code>, <code dir="auto">(Type)</code></td>
+<td><code dir="auto">DependenciesFromAssemblyOf(ITypeSymbol)</code>, <code dir="auto">DependenciesFromAssembly(IAssemblySymbol)</code>, <code dir="auto">(string)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">IncludeSystemAssemblies()</code></td>
+<td><code dir="auto">IncludeSystemAssemblies()</code></td>
+</tr>
+<tr>
+<td><code dir="auto">GetTypes()</code>, <code dir="auto">GetTypes(bool publicOnly)</code></td>
+<td><code dir="auto">GetTypes()</code>, <code dir="auto">GetTypes(bool publicOnly)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">GetTypes(Action&#x3C;ITypeFilter>)</code>, <code dir="auto">(bool, Action&#x3C;…>)</code></td>
+<td><code dir="auto">GetTypes(Action&#x3C;ITypeSymbolFilter>)</code>, <code dir="auto">GetTypes(bool, Action&#x3C;ITypeSymbolFilter>)</code></td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h3"><h3 id="type-filters">Type filters</h3><a class="sl-anchor-link" href="#type-filters"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Type filters”</span></a></div>
 <p>Every filter call adds a clause, and a type must match all of them.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Specular (runtime)</th><th>Specular.Scanning</th></tr></thead><tbody><tr><td><code dir="auto">AssignableTo&#x3C;T>()</code>, <code dir="auto">AssignableTo(Type)</code></td><td><code dir="auto">AssignableTo(ITypeSymbol)</code>, <code dir="auto">AssignableTo(string metadataName)</code></td></tr><tr><td><code dir="auto">AssignableToAny(Type, params Type[])</code></td><td><code dir="auto">AssignableToAny(ITypeSymbol, params ITypeSymbol[])</code></td></tr><tr><td><code dir="auto">NotAssignableTo&#x3C;T>()</code>, <code dir="auto">NotAssignableTo(Type)</code></td><td><code dir="auto">NotAssignableTo(ITypeSymbol)</code>, <code dir="auto">NotAssignableTo(string metadataName)</code></td></tr><tr><td><code dir="auto">NotAssignableToAny(Type, params Type[])</code></td><td><code dir="auto">NotAssignableToAny(ITypeSymbol, params ITypeSymbol[])</code></td></tr><tr><td><code dir="auto">StartsWith</code>, <code dir="auto">EndsWith</code>, <code dir="auto">Contains</code> and their <code dir="auto">Not…</code> forms</td><td>The same, with the same <code dir="auto">(string, params string[])</code> signatures</td></tr><tr><td><code dir="auto">InExactNamespaceOf&#x3C;T>()</code>, <code dir="auto">(Type, params Type[])</code></td><td><code dir="auto">InExactNamespaceOf(ITypeSymbol, params ITypeSymbol[])</code></td></tr><tr><td><code dir="auto">InNamespaceOf&#x3C;T>()</code>, <code dir="auto">NotInNamespaceOf&#x3C;T>()</code> and <code dir="auto">Type</code> forms</td><td><code dir="auto">InNamespaceOf(…)</code>, <code dir="auto">NotInNamespaceOf(…)</code> with <code dir="auto">ITypeSymbol</code> arguments</td></tr><tr><td><code dir="auto">InExactNamespaces</code>, <code dir="auto">InNamespaces</code>, <code dir="auto">NotInNamespaces</code></td><td>The same, with the same <code dir="auto">(string, params string[])</code> signatures</td></tr><tr><td><code dir="auto">WithAttribute&#x3C;T>()</code>, <code dir="auto">(Type)</code>, <code dir="auto">(string)</code></td><td><code dir="auto">WithAttribute(ITypeSymbol)</code>, <code dir="auto">WithAttribute(string)</code></td></tr><tr><td><code dir="auto">WithAnyAttribute(Type, …)</code>, <code dir="auto">(string, …)</code></td><td><code dir="auto">WithAnyAttribute(ITypeSymbol, …)</code>, <code dir="auto">WithAnyAttribute(string, …)</code></td></tr><tr><td><code dir="auto">WithoutAttribute&#x3C;T>()</code>, <code dir="auto">(Type)</code>, <code dir="auto">(string)</code></td><td><code dir="auto">WithoutAttribute(ITypeSymbol)</code>, <code dir="auto">WithoutAttribute(string)</code></td></tr><tr><td><code dir="auto">KindOf(TypeKindFilter, …)</code>, <code dir="auto">NotKindOf(…)</code></td><td><code dir="auto">KindOf(TypeKind, …)</code>, <code dir="auto">NotKindOf(TypeKind, …)</code></td></tr><tr><td><code dir="auto">InfoOf(TypeInfoFilter, …)</code>, <code dir="auto">NotInfoOf(…)</code></td><td><code dir="auto">InfoOf(TypeInfoFilter, …)</code>, <code dir="auto">NotInfoOf(…)</code></td></tr><tr><td>none</td><td><code dir="auto">Where(CustomTypeFilter)</code></td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Specular (runtime)</th>
+<th>Specular.Scanning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">AssignableTo&#x3C;T>()</code>, <code dir="auto">AssignableTo(Type)</code></td>
+<td><code dir="auto">AssignableTo(ITypeSymbol)</code>, <code dir="auto">AssignableTo(string metadataName)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">AssignableToAny(Type, params Type[])</code></td>
+<td><code dir="auto">AssignableToAny(ITypeSymbol, params ITypeSymbol[])</code></td>
+</tr>
+<tr>
+<td><code dir="auto">NotAssignableTo&#x3C;T>()</code>, <code dir="auto">NotAssignableTo(Type)</code></td>
+<td><code dir="auto">NotAssignableTo(ITypeSymbol)</code>, <code dir="auto">NotAssignableTo(string metadataName)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">NotAssignableToAny(Type, params Type[])</code></td>
+<td><code dir="auto">NotAssignableToAny(ITypeSymbol, params ITypeSymbol[])</code></td>
+</tr>
+<tr>
+<td><code dir="auto">StartsWith</code>, <code dir="auto">EndsWith</code>, <code dir="auto">Contains</code> and their <code dir="auto">Not…</code> forms</td>
+<td>The same, with the same <code dir="auto">(string, params string[])</code> signatures</td>
+</tr>
+<tr>
+<td><code dir="auto">InExactNamespaceOf&#x3C;T>()</code>, <code dir="auto">(Type, params Type[])</code></td>
+<td><code dir="auto">InExactNamespaceOf(ITypeSymbol, params ITypeSymbol[])</code></td>
+</tr>
+<tr>
+<td><code dir="auto">InNamespaceOf&#x3C;T>()</code>, <code dir="auto">NotInNamespaceOf&#x3C;T>()</code> and <code dir="auto">Type</code> forms</td>
+<td><code dir="auto">InNamespaceOf(…)</code>, <code dir="auto">NotInNamespaceOf(…)</code> with <code dir="auto">ITypeSymbol</code> arguments</td>
+</tr>
+<tr>
+<td><code dir="auto">InExactNamespaces</code>, <code dir="auto">InNamespaces</code>, <code dir="auto">NotInNamespaces</code></td>
+<td>The same, with the same <code dir="auto">(string, params string[])</code> signatures</td>
+</tr>
+<tr>
+<td><code dir="auto">WithAttribute&#x3C;T>()</code>, <code dir="auto">(Type)</code>, <code dir="auto">(string)</code></td>
+<td><code dir="auto">WithAttribute(ITypeSymbol)</code>, <code dir="auto">WithAttribute(string)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">WithAnyAttribute(Type, …)</code>, <code dir="auto">(string, …)</code></td>
+<td><code dir="auto">WithAnyAttribute(ITypeSymbol, …)</code>, <code dir="auto">WithAnyAttribute(string, …)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">WithoutAttribute&#x3C;T>()</code>, <code dir="auto">(Type)</code>, <code dir="auto">(string)</code></td>
+<td><code dir="auto">WithoutAttribute(ITypeSymbol)</code>, <code dir="auto">WithoutAttribute(string)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">KindOf(TypeKindFilter, …)</code>, <code dir="auto">NotKindOf(…)</code></td>
+<td><code dir="auto">KindOf(TypeKind, …)</code>, <code dir="auto">NotKindOf(TypeKind, …)</code></td>
+</tr>
+<tr>
+<td><code dir="auto">InfoOf(TypeInfoFilter, …)</code>, <code dir="auto">NotInfoOf(…)</code></td>
+<td><code dir="auto">InfoOf(TypeInfoFilter, …)</code>, <code dir="auto">NotInfoOf(…)</code></td>
+</tr>
+<tr>
+<td>none</td>
+<td><code dir="auto">Where(CustomTypeFilter)</code></td>
+</tr>
+</tbody>
+</table>
 <p>The rules match Specular’s own generator:</p>
 <ul>
 <li><strong>Name filters</strong> compare the type’s simple name (<code dir="auto">type.Name</code>, without namespace or generic arity), case-sensitively.</li>
@@ -332,60 +332,60 @@ assembly matches when <strong>any</strong> of them selects it. <code dir="auto">
 <li>With no specific selection, every assembly that’s left matches. That includes the compilation’s own assembly.</li>
 <li>An empty selection matches nothing.</li>
 </ol>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Selection</th><th>Scans</th></tr></thead><tbody><tr><td><code dir="auto">FromAssemblies()</code></td><td>Every assembly in scope: the references and the compilation’s own</td></tr><tr><td><code dir="auto">FromAssemblyOf(a)</code></td><td><code dir="auto">a</code>’s assembly</td></tr><tr><td><code dir="auto">FromAssemblyOf(a).FromAssemblyOf(b)</code></td><td><code dir="auto">a</code>’s assembly <strong>and</strong> <code dir="auto">b</code>’s assembly</td></tr><tr><td><code dir="auto">FromAssemblies().FromAssemblyOf(a)</code></td><td>Only <code dir="auto">a</code>’s assembly</td></tr><tr><td><code dir="auto">DependenciesFromAssemblyOf(t)</code></td><td>Every assembly that directly references <code dir="auto">t</code>’s assembly (not <code dir="auto">t</code>’s assembly itself)</td></tr><tr><td><code dir="auto">FromAssemblies().DependenciesFromAssemblyOf(t)</code></td><td>The same: every assembly that references <code dir="auto">t</code>’s assembly</td></tr><tr><td><code dir="auto">FromAssemblyOf(a).DependenciesFromAssemblyOf(c)</code></td><td><code dir="auto">a</code>’s assembly, plus every assembly that references <code dir="auto">c</code>’s assembly</td></tr><tr><td><code dir="auto">FromAssemblies().NotFromAssemblyOf(x)</code></td><td>Every assembly except <code dir="auto">x</code>’s</td></tr><tr><td><code dir="auto">NotFromAssemblyOf(x)</code></td><td>Every assembly except <code dir="auto">x</code>’s</td></tr><tr><td><code dir="auto">FromAssemblyOf(a).NotFromAssemblyOf(a)</code></td><td>Nothing</td></tr><tr><td><code dir="auto">IncludeSystemAssemblies()</code></td><td>Every assembly, core and framework assemblies included</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Selection</th>
+<th>Scans</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">FromAssemblies()</code></td>
+<td>Every assembly in scope: the references and the compilation’s own</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblyOf(a)</code></td>
+<td><code dir="auto">a</code>’s assembly</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblyOf(a).FromAssemblyOf(b)</code></td>
+<td><code dir="auto">a</code>’s assembly <strong>and</strong> <code dir="auto">b</code>’s assembly</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblies().FromAssemblyOf(a)</code></td>
+<td>Only <code dir="auto">a</code>’s assembly</td>
+</tr>
+<tr>
+<td><code dir="auto">DependenciesFromAssemblyOf(t)</code></td>
+<td>Every assembly that directly references <code dir="auto">t</code>’s assembly (not <code dir="auto">t</code>’s assembly itself)</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblies().DependenciesFromAssemblyOf(t)</code></td>
+<td>The same: every assembly that references <code dir="auto">t</code>’s assembly</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblyOf(a).DependenciesFromAssemblyOf(c)</code></td>
+<td><code dir="auto">a</code>’s assembly, plus every assembly that references <code dir="auto">c</code>’s assembly</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblies().NotFromAssemblyOf(x)</code></td>
+<td>Every assembly except <code dir="auto">x</code>’s</td>
+</tr>
+<tr>
+<td><code dir="auto">NotFromAssemblyOf(x)</code></td>
+<td>Every assembly except <code dir="auto">x</code>’s</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblyOf(a).NotFromAssemblyOf(a)</code></td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td><code dir="auto">IncludeSystemAssemblies()</code></td>
+<td>Every assembly, core and framework assemblies included</td>
+</tr>
+</tbody>
+</table>
 <p><code dir="auto">DependenciesFromAssembly</code> with an assembly the compilation doesn’t reference selects nothing. It still counts as a specific
 selection, so it never widens the scan to everything.</p>
 <aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>Specular’s own generator applies the same rules. Before this change it required every clause to match, so
@@ -416,77 +416,77 @@ that assembly is unchanged, even when the project’s own code changes.</li>
 </ul>
 <div class="sl-heading-wrapper level-h2"><h2 id="results">Results</h2><a class="sl-anchor-link" href="#results"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Results”</span></a></div>
 <p>A scan returns a <code dir="auto">ScanResult</code>:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Member</th><th>What it holds</th></tr></thead><tbody><tr><td><code dir="auto">Request</code></td><td>The <code dir="auto">ScanRequest</code> that produced it.</td></tr><tr><td><code dir="auto">Assemblies</code></td><td><code dir="auto">EquatableArray&#x3C;ScannedAssembly></code>: the assemblies that passed the assembly filter, ordered by name.</td></tr><tr><td><code dir="auto">Types</code></td><td><code dir="auto">EquatableArray&#x3C;ScannedType></code>: for a types scan, the matched types ordered by assembly and metadata name. Empty for an assemblies scan.</td></tr><tr><td><code dir="auto">UnresolvedTypes</code></td><td><code dir="auto">EquatableArray&#x3C;TypeReference></code>: each type the request’s filters named that couldn’t be resolved, in order of first appearance.</td></tr><tr><td><code dir="auto">Resolve(Compilation)</code></td><td>The same result as symbols, in a <code dir="auto">ScanSymbols</code> (<code dir="auto">Assemblies</code> and <code dir="auto">Types</code> as immutable arrays).</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Member</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">Request</code></td>
+<td>The <code dir="auto">ScanRequest</code> that produced it.</td>
+</tr>
+<tr>
+<td><code dir="auto">Assemblies</code></td>
+<td><code dir="auto">EquatableArray&#x3C;ScannedAssembly></code>: the assemblies that passed the assembly filter, ordered by name.</td>
+</tr>
+<tr>
+<td><code dir="auto">Types</code></td>
+<td><code dir="auto">EquatableArray&#x3C;ScannedType></code>: for a types scan, the matched types ordered by assembly and metadata name. Empty for an assemblies scan.</td>
+</tr>
+<tr>
+<td><code dir="auto">UnresolvedTypes</code></td>
+<td><code dir="auto">EquatableArray&#x3C;TypeReference></code>: each type the request’s filters named that couldn’t be resolved, in order of first appearance.</td>
+</tr>
+<tr>
+<td><code dir="auto">Resolve(Compilation)</code></td>
+<td>The same result as symbols, in a <code dir="auto">ScanSymbols</code> (<code dir="auto">Assemblies</code> and <code dir="auto">Types</code> as immutable arrays).</td>
+</tr>
+</tbody>
+</table>
 <p><code dir="auto">ScannedAssembly</code> has the assembly’s <code dir="auto">Name</code> and <code dir="auto">HasInaccessibleMatches</code>: whether any type matched in it can’t be referenced
 from the compilation.</p>
 <p><code dir="auto">ScannedType</code> describes a type by value, so results can be cached and compared:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Meaning</th></tr></thead><tbody><tr><td><code dir="auto">AssemblyName</code></td><td>The containing assembly’s metadata name.</td></tr><tr><td><code dir="auto">MetadataName</code></td><td>The full metadata name, as <code dir="auto">GetTypeByMetadataName</code> takes it (<code dir="auto">MyLib.Outer+Inner</code>, <code dir="auto">MyLib.IHandler`1</code>).</td></tr><tr><td><code dir="auto">FullyQualifiedName</code></td><td>A <code dir="auto">global::</code>-qualified C# name to emit (<code dir="auto">global::MyLib.Outer.Inner</code>, <code dir="auto">global::MyLib.IHandler&#x3C;T></code>). For <code dir="auto">typeof</code> of an open generic, keep only the commas inside each <code dir="auto">&#x3C;…></code> (<code dir="auto">global::MyLib.IHandler&#x3C;></code>).</td></tr><tr><td><code dir="auto">Kind</code></td><td>The Roslyn <code dir="auto">TypeKind</code>.</td></tr><tr><td><code dir="auto">DeclaredAccessibility</code></td><td>The declared accessibility.</td></tr><tr><td><code dir="auto">IsAccessible</code></td><td>Whether the compilation can reference the type. This takes into account the declared accessibility, the containing types and <code dir="auto">InternalsVisibleTo</code>.</td></tr><tr><td><code dir="auto">Arity</code></td><td>The number of generic type parameters.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">AssemblyName</code></td>
+<td>The containing assembly’s metadata name.</td>
+</tr>
+<tr>
+<td><code dir="auto">MetadataName</code></td>
+<td>The full metadata name, as <code dir="auto">GetTypeByMetadataName</code> takes it (<code dir="auto">MyLib.Outer+Inner</code>, <code dir="auto">MyLib.IHandler`1</code>).</td>
+</tr>
+<tr>
+<td><code dir="auto">FullyQualifiedName</code></td>
+<td>A <code dir="auto">global::</code>-qualified C# name to emit (<code dir="auto">global::MyLib.Outer.Inner</code>, <code dir="auto">global::MyLib.IHandler&#x3C;T></code>). For <code dir="auto">typeof</code> of an open generic, keep only the commas inside each <code dir="auto">&#x3C;…></code> (<code dir="auto">global::MyLib.IHandler&#x3C;></code>).</td>
+</tr>
+<tr>
+<td><code dir="auto">Kind</code></td>
+<td>The Roslyn <code dir="auto">TypeKind</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">DeclaredAccessibility</code></td>
+<td>The declared accessibility.</td>
+</tr>
+<tr>
+<td><code dir="auto">IsAccessible</code></td>
+<td>Whether the compilation can reference the type. This takes into account the declared accessibility, the containing types and <code dir="auto">InternalsVisibleTo</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">Arity</code></td>
+<td>The number of generic type parameters.</td>
+</tr>
+</tbody>
+</table>
 <p>Scans also return types your generated code can’t name, such as <code dir="auto">internal</code> types in another assembly. Check <code dir="auto">IsAccessible</code>
 before you emit <code dir="auto">typeof(...)</code> or a <code dir="auto">new</code> expression.</p>
 <p><code dir="auto">ScanSymbols</code> holds symbols, so it isn’t equatable. Use <code dir="auto">Resolve</code> inside an output step, not as a pipeline value. Entries that
@@ -580,91 +580,91 @@ picks out its own file), once per file even when Specular adds its own file too;
 rescan on every build, and <code dir="auto">Clean</code> still deletes the files.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="properties">Properties</h3><a class="sl-anchor-link" href="#properties"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Properties”</span></a></div>
 <p>Set these in your generator’s project file.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Default</th><th>Effect</th></tr></thead><tbody><tr><td><code dir="auto">SpecularScanningPack</code></td><td><code dir="auto">true</code></td><td><code dir="auto">false</code> adds nothing to the package.</td></tr><tr><td><code dir="auto">SpecularScanningBundleLibrary</code></td><td><code dir="auto">true</code></td><td><code dir="auto">false</code> leaves <code dir="auto">Specular.Scanning.dll</code> out of the <code dir="auto">analyzers/</code> folders; the generator then has to ship it. DLL package only.</td></tr><tr><td><code dir="auto">SpecularScanningPackCacheTargets</code></td><td><code dir="auto">true</code></td><td><code dir="auto">false</code> leaves the cache wiring out of the package. Projects using the generator then rescan on every build unless they import <code dir="auto">Specular.Scanning.Cache.targets</code> themselves.</td></tr><tr><td><code dir="auto">SpecularScanningAnalyzerPackPaths</code></td><td>empty</td><td>The <code dir="auto">analyzers/</code> folders the generator is packed into, separated by <code dir="auto">;</code>. Replaces the folders read from the pack items; set it when you pack the generator some other way.</td></tr><tr><td><code dir="auto">SpecularScanningLibraryAssembly</code></td><td>the package’s Roslyn 5.0 build</td><td>The <code dir="auto">Specular.Scanning.dll</code> returned from <code dir="auto">GetTargetPath</code>, with the <code dir="auto">System.Text.Json.dll</code> beside it. Empty with the Sources package. Set it when the generator references the library’s project rather than a package; see <a href="#referencing-the-library-project">In this repository</a>.</td></tr><tr><td><code dir="auto">SpecularScanningAddToTargetPath</code></td><td><code dir="auto">true</code> (<code dir="auto">false</code> with <code dir="auto">ImportCacheTargets</code>)</td><td><code dir="auto">false</code> stops returning <code dir="auto">Specular.Scanning.dll</code> and its <code dir="auto">System.Text.Json.dll</code> from <code dir="auto">GetTargetPath</code>. See <a href="#using-the-generator-through-a-projectreference">ProjectReference</a>.</td></tr><tr><td><code dir="auto">SpecularScanningImportCacheTargets</code></td><td><code dir="auto">false</code></td><td><code dir="auto">true</code> imports the cache wiring into this project. For a project that uses the generator through a <code dir="auto">ProjectReference</code>.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Default</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">SpecularScanningPack</code></td>
+<td><code dir="auto">true</code></td>
+<td><code dir="auto">false</code> adds nothing to the package.</td>
+</tr>
+<tr>
+<td><code dir="auto">SpecularScanningBundleLibrary</code></td>
+<td><code dir="auto">true</code></td>
+<td><code dir="auto">false</code> leaves <code dir="auto">Specular.Scanning.dll</code> out of the <code dir="auto">analyzers/</code> folders; the generator then has to ship it. DLL package only.</td>
+</tr>
+<tr>
+<td><code dir="auto">SpecularScanningPackCacheTargets</code></td>
+<td><code dir="auto">true</code></td>
+<td><code dir="auto">false</code> leaves the cache wiring out of the package. Projects using the generator then rescan on every build unless they import <code dir="auto">Specular.Scanning.Cache.targets</code> themselves.</td>
+</tr>
+<tr>
+<td><code dir="auto">SpecularScanningAnalyzerPackPaths</code></td>
+<td>empty</td>
+<td>The <code dir="auto">analyzers/</code> folders the generator is packed into, separated by <code dir="auto">;</code>. Replaces the folders read from the pack items; set it when you pack the generator some other way.</td>
+</tr>
+<tr>
+<td><code dir="auto">SpecularScanningLibraryAssembly</code></td>
+<td>the package’s Roslyn 5.0 build</td>
+<td>The <code dir="auto">Specular.Scanning.dll</code> returned from <code dir="auto">GetTargetPath</code>, with the <code dir="auto">System.Text.Json.dll</code> beside it. Empty with the Sources package. Set it when the generator references the library’s project rather than a package; see <a href="#referencing-the-library-project">In this repository</a>.</td>
+</tr>
+<tr>
+<td><code dir="auto">SpecularScanningAddToTargetPath</code></td>
+<td><code dir="auto">true</code> (<code dir="auto">false</code> with <code dir="auto">ImportCacheTargets</code>)</td>
+<td><code dir="auto">false</code> stops returning <code dir="auto">Specular.Scanning.dll</code> and its <code dir="auto">System.Text.Json.dll</code> from <code dir="auto">GetTargetPath</code>. See <a href="#using-the-generator-through-a-projectreference">ProjectReference</a>.</td>
+</tr>
+<tr>
+<td><code dir="auto">SpecularScanningImportCacheTargets</code></td>
+<td><code dir="auto">false</code></td>
+<td><code dir="auto">true</code> imports the cache wiring into this project. For a project that uses the generator through a <code dir="auto">ProjectReference</code>.</td>
+</tr>
+</tbody>
+</table>
 <p>The helper finds your <code dir="auto">analyzers/</code> folders from what the project packs: <code dir="auto">None</code> and <code dir="auto">Content</code> items with <code dir="auto">Pack="true"</code> and a
 <code dir="auto">PackagePath</code>, and <code dir="auto">TfmSpecificPackageFile</code> items. That covers the usual generator layouts.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="diagnostics">Diagnostics</h3><a class="sl-anchor-link" href="#diagnostics"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Diagnostics”</span></a></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Code</th><th>Severity</th><th>Meaning</th></tr></thead><tbody><tr><td><code dir="auto">SPECSCAN001</code></td><td>Warning</td><td><code dir="auto">Specular.Scanning</code> is referenced without <code dir="auto">PrivateAssets="all"</code>. Your package would depend on it, which makes the library a compile reference of every project that uses your generator.</td></tr><tr><td><code dir="auto">SPECSCAN002</code></td><td>Warning</td><td><code dir="auto">IsRoslynComponent</code> is <code dir="auto">true</code>, but nothing is packed under <code dir="auto">analyzers/</code>, so nothing is added.</td></tr><tr><td><code dir="auto">SPECSCAN003</code></td><td>Warning</td><td>The project packs both its own <code dir="auto">&#x3C;PackageId>.targets</code> and <code dir="auto">.props</code>, and neither imports the cache wiring. Add this line to one of them: <code dir="auto">&#x3C;Import Project="$(MSBuildThisFileDirectory)Specular.Scanning.Cache.targets" Condition="'$(_SpecularScanningCacheImported)' != 'true'" /></code></td></tr><tr><td><code dir="auto">SPECSCAN004</code></td><td>Warning</td><td>An <code dir="auto">analyzers/</code> folder targets a Roslyn version older than 5.0. Nothing is added to it.</td></tr><tr><td><code dir="auto">SPECSCAN005</code></td><td>Error</td><td><code dir="auto">Specular.Scanning.Sources</code> only: the project’s <code dir="auto">LangVersion</code> is older than C# 14.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Severity</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">SPECSCAN001</code></td>
+<td>Warning</td>
+<td><code dir="auto">Specular.Scanning</code> is referenced without <code dir="auto">PrivateAssets="all"</code>. Your package would depend on it, which makes the library a compile reference of every project that uses your generator.</td>
+</tr>
+<tr>
+<td><code dir="auto">SPECSCAN002</code></td>
+<td>Warning</td>
+<td><code dir="auto">IsRoslynComponent</code> is <code dir="auto">true</code>, but nothing is packed under <code dir="auto">analyzers/</code>, so nothing is added.</td>
+</tr>
+<tr>
+<td><code dir="auto">SPECSCAN003</code></td>
+<td>Warning</td>
+<td>The project packs both its own <code dir="auto">&#x3C;PackageId>.targets</code> and <code dir="auto">.props</code>, and neither imports the cache wiring. Add this line to one of them: <code dir="auto">&#x3C;Import Project="$(MSBuildThisFileDirectory)Specular.Scanning.Cache.targets" Condition="'$(_SpecularScanningCacheImported)' != 'true'" /></code></td>
+</tr>
+<tr>
+<td><code dir="auto">SPECSCAN004</code></td>
+<td>Warning</td>
+<td>An <code dir="auto">analyzers/</code> folder targets a Roslyn version older than 5.0. Nothing is added to it.</td>
+</tr>
+<tr>
+<td><code dir="auto">SPECSCAN005</code></td>
+<td>Error</td>
+<td><code dir="auto">Specular.Scanning.Sources</code> only: the project’s <code dir="auto">LangVersion</code> is older than C# 14.</td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h3"><h3 id="using-the-generator-through-a-projectreference">Using the generator through a <code dir="auto">ProjectReference</code></h3><a class="sl-anchor-link" href="#using-the-generator-through-a-projectreference"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Using the generator through a ProjectReference”</span></a></div>
 <p>Inside your own solution (tests, samples) you may use the generator through a <code dir="auto">ProjectReference</code> rather than a package:</p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="xml"><code><div class="ec-line"><div class="code"><span style="--1:#8844AE"><span style="--0:#7FDBCA">&#x3C;</span><span style="--0:#CAECE6">ItemGroup</span><span style="--0:#7FDBCA">></span></span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--1:#8844AE"><span style="--0:#7FDBCA">&#x3C;</span><span style="--0:#CAECE6">ProjectReference</span><span style="--0:#7FDBCA"> </span></span><span style="--0:#C5E478;--1:#3B61B0">Include</span><span style="--0:#7FDBCA;--1:#8844AE">=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">../MyGenerator/MyGenerator.csproj</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#7FDBCA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">OutputItemType</span><span style="--0:#7FDBCA;--1:#8844AE">=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">Analyzer</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#7FDBCA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">ReferenceOutputAssembly</span><span style="--0:#7FDBCA;--1:#8844AE">=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">false</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#7FDBCA;--1:#8844AE"> /></span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#919F9F;--1:#5F636F">&#x3C;!-- Only for the cache wiring. --></span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--1:#8844AE"><span style="--0:#7FDBCA">&#x3C;</span><span style="--0:#CAECE6">PackageReference</span><span style="--0:#7FDBCA"> </span></span><span style="--0:#C5E478;--1:#3B61B0">Include</span><span style="--0:#7FDBCA;--1:#8844AE">=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">Specular.Scanning</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#7FDBCA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">Version</span><span style="--0:#7FDBCA;--1:#8844AE">=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">x.y.z</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#7FDBCA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">PrivateAssets</span><span style="--0:#7FDBCA;--1:#8844AE">=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">all</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#7FDBCA;--1:#8844AE"> </span><span style="--0:#C5E478;--1:#3B61B0">IncludeAssets</span><span style="--0:#7FDBCA;--1:#8844AE">=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">build</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#7FDBCA;--1:#8844AE"> /></span></div></div><div class="ec-line"><div class="code"><span style="--1:#8844AE"><span style="--0:#7FDBCA">&#x3C;/</span><span style="--0:#CAECE6">ItemGroup</span><span style="--0:#7FDBCA">></span></span></div></div><div class="ec-line"><div class="code">

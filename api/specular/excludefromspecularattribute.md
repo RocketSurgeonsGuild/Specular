@@ -2,10 +2,10 @@
 
 - Kind: `class`
 - Package: [Specular](/Specular/api/specular.md)
-- Version: `0.5.2-beta.52`
+- Version: `0.5.2-beta.55`
 - Namespace: `Specular.Abstractions`
 - Target framework: `net10.0`
-- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.76cd072d2f76432a378e595524615971ebb60358/src/Specular/Abstractions/ExcludeFromSpecularAttribute.cs)
+- Source: [GitHub](https://github.com/RocketSurgeonsGuild/Specular/blob/Branch.main.Sha.68c6e8a27d230e10b8461d83e261c9924f8514ea/src/Specular/Abstractions/ExcludeFromSpecularAttribute.cs)
 - Inherits: `Attribute`
 
 Exclude the given assembly from compiled type provider resolution.

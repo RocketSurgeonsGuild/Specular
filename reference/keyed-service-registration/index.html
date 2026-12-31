@@ -67,32 +67,32 @@
 <p><strong>Constructor:</strong></p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="csharp"><code><div class="ec-line"><div class="code"><span style="--0:#82AAFF;--1:#3B61B0">KeyedServiceRegistrationAttribute</span><span style="--0:#D6DEEB;--1:#403F53">(</span><span style="--0:#C792EA;--1:#8844AE">object</span><span style="--0:#7FDBCA;--1:#096E72">?</span><span style="--0:#D6DEEB;--1:#403F53"> key, ServiceLifetime lifetime, params </span><span style="--0:#FAF39F;--1:#111111">Type</span><span style="--0:#D6DEEB;--1:#403F53">[] serviceTypes)</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="KeyedServiceRegistrationAttribute(object? key, ServiceLifetime lifetime, params Type[] serviceTypes)"><div></div></button></div></figure></div>
 <p><strong>Properties:</strong></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code dir="auto">Key</code></td><td><code dir="auto">object?</code></td><td>The service key. Must be a compile-time constant (string, number, bool, char, enum, <code dir="auto">Type</code>, or <code dir="auto">null</code>).</td></tr><tr><td><code dir="auto">ServiceTypes</code></td><td><code dir="auto">ImmutableArray&#x3C;Type></code></td><td>The service types to register against. Empty means register against all implemented interfaces (plus self).</td></tr><tr><td><code dir="auto">Lifetime</code></td><td><code dir="auto">ServiceLifetime</code></td><td>The DI lifetime. Always required.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">Key</code></td>
+<td><code dir="auto">object?</code></td>
+<td>The service key. Must be a compile-time constant (string, number, bool, char, enum, <code dir="auto">Type</code>, or <code dir="auto">null</code>).</td>
+</tr>
+<tr>
+<td><code dir="auto">ServiceTypes</code></td>
+<td><code dir="auto">ImmutableArray&#x3C;Type></code></td>
+<td>The service types to register against. Empty means register against all implemented interfaces (plus self).</td>
+</tr>
+<tr>
+<td><code dir="auto">Lifetime</code></td>
+<td><code dir="auto">ServiceLifetime</code></td>
+<td>The DI lifetime. Always required.</td>
+</tr>
+</tbody>
+</table>
 <p><code dir="auto">AllowMultiple = true</code> means a single class can carry multiple <code dir="auto">[KeyedServiceRegistration]</code> attributes — for different keys, different service types, or different lifetimes.</p>
 <p>Two registrations are only considered duplicates (and raise a diagnostic) when both the <strong>service type and the key</strong> match. The same service type may be registered any number of times under distinct keys:</p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="csharp"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">[KeyedServiceRegistration(</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">primary</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#B2CCD6;--1:#3B61B0">ServiceLifetime</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">Singleton</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">typeof</span><span style="--0:#D6DEEB;--1:#403F53">(ICache))]</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">[KeyedServiceRegistration(</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">fallback</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#B2CCD6;--1:#3B61B0">ServiceLifetime</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">Singleton</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">typeof</span><span style="--0:#D6DEEB;--1:#403F53">(ICache))]</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">public</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">class</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#FFCB8B;--1:#3B61B0">RedisCache</span><span style="--0:#D6DEEB;--1:#403F53"> : ICache { }</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="[KeyedServiceRegistration(&#x22;primary&#x22;, ServiceLifetime.Singleton, typeof(ICache))][KeyedServiceRegistration(&#x22;fallback&#x22;, ServiceLifetime.Singleton, typeof(ICache))]public class RedisCache : ICache { }"><div></div></button></div></figure></div>
