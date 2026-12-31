@@ -304,3 +304,80 @@ jobs:
                           echo "::warning title=Symbols not published::nuget.org rejected $(basename "$symbols"); its package is published without symbols."
                       fi
                   done
+
+    # Trial only, removed before merging: publish-results.yml runs from the default branch, so its steps run here once.
+    trial:
+        needs: build
+        if: always() && github.event_name == 'pull_request'
+        runs-on: ubuntu-latest
+        permissions:
+            actions: read
+            checks: write
+            contents: read
+            pull-requests: write
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v7
+              with:
+                  sparse-checkout: .github/actions
+            - name: 📥 Download event
+              continue-on-error: true
+              uses: actions/download-artifact@v8
+              with:
+                  name: event
+                  path: artifacts/
+            - name: 📥 Download test data
+              continue-on-error: true
+              uses: actions/download-artifact@v8
+              with:
+                  name: test data
+                  path: artifacts/tests/
+            - name: 📥 Download coverage data
+              continue-on-error: true
+              uses: actions/download-artifact@v8
+              with:
+                  name: coverage
+                  path: artifacts/coverage/
+            - name: 🚀 Publish Test Results
+              if: always()
+              uses: EnricoMi/publish-unit-test-result-action@v2
+              with:
+                  commit: ${{ github.event.pull_request.head.sha }}
+                  event_file: artifacts/event.json
+                  event_name: ${{ github.event_name }}
+                  files: artifacts/tests/**/*.trx
+                  # The results are an artifact of the pull request (below) and the Test Results check, not a comment.
+                  comment_mode: 'off'
+                  check_name: Test Results (trial)
+                  json_file: artifacts/test-results.json
+            - name: 📝 Write the test report
+              id: report
+              if: always() && github.event.pull_request.number != '' && hashFiles('artifacts/test-results.json') != ''
+              run: |
+                  jq --raw-output '
+                      def failures: [.annotations[]? | select(.annotation_level != "notice")];
+                      "# \(.title)", "", (.summary | sub("\\n*\\[test-results\\]:data:[^\\n]*"; "")), "",
+                      (failures | if length > 0 then "## Failures", "" else empty end),
+                      (failures[:50][] | "<details><summary>\(.title // .path | @html)</summary>", "",
+                          "~~~~text", ([.message, .raw_details] | map(select(. != null)) | join("\n\n") | .[:4000]), "~~~~", "", "</details>", ""),
+                      (failures | if length > 50 then "\(length - 50) more are in the check.", "" else empty end),
+                      "[Test Results check](\(.check_url)) · [Build run](\(env.RUN_URL))"
+                  ' artifacts/test-results.json > artifacts/test-results.md
+              env:
+                  RUN_URL: ${{ format('{0}/{1}/actions/runs/{2}', github.server_url, github.repository, github.run_id) }}
+            - name: 🚀 Publish the test report
+              if: always() && steps.report.outcome == 'success'
+              uses: ./.github/actions/pull-request-artifact
+              with:
+                  pull-request: ${{ github.event.pull_request.number }}
+                  name: Test Results
+                  path: artifacts/test-results.md
+                  commit: ${{ github.event.pull_request.head.sha }}
+            - name: 🚀 Publish the coverage report
+              if: always() && github.event.pull_request.number != '' && hashFiles('artifacts/coverage/summary/SummaryGithub.md') != ''
+              uses: ./.github/actions/pull-request-artifact
+              with:
+                  pull-request: ${{ github.event.pull_request.number }}
+                  name: Coverage
+                  path: artifacts/coverage/summary/SummaryGithub.md
+                  commit: ${{ github.event.pull_request.head.sha }}
