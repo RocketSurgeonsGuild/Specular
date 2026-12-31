@@ -1,2 +1,4 @@
 solution: Specular.slnx
 packageIconUrl: https://raw.githubusercontent.com/RocketSurgeonsGuild/graphics/master/png/social-square-thrust-rounded.png
+# Read by the test run, so what it leaves out is in no coverage report and does not reach Codecov.
+RunSettings: test/coverage.runsettings
