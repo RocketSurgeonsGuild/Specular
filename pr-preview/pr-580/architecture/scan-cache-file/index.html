@@ -77,96 +77,96 @@ the library. See <a href="../../guide/scanning-from-your-generator/#packaging-an
 <div class="sl-heading-wrapper level-h2"><h2 id="shape">Shape</h2><a class="sl-anchor-link" href="#shape"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Shape”</span></a></div>
 <p>The file is compact JSON, written on one line. Laid out:</p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="json"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"schema"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">2</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"scans"</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#7FDBCA;--1:#096E72">"&#x3C;request key>"</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">            </span><span style="--0:#7FDBCA;--1:#096E72">"MyLib"</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">                </span><span style="--0:#7FDBCA;--1:#096E72">"mvid"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">6f9619ff-8b86-d011-b42d-00c04fc964ff</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">                </span><span style="--0:#7FDBCA;--1:#096E72">"types"</span><span style="--0:#D6DEEB;--1:#403F53">: [</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">                    </span></span><span style="--0:#D6DEEB;--1:#403F53">{ </span><span style="--0:#7FDBCA;--1:#096E72">"name"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">MyLib.FirstPlugin</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"fullyQualifiedName"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">global::MyLib.FirstPlugin</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"kind"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">2</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"access"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">6</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"accessible"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#FF6A83;--1:#A24848">true</span><span style="--0:#D6DEEB;--1:#403F53"> },</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">                    </span></span><span style="--0:#D6DEEB;--1:#403F53">{ </span><span style="--0:#7FDBCA;--1:#096E72">"name"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">MyLib.Outer+NestedPlugin</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"fullyQualifiedName"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">global::MyLib.Outer.NestedPlugin</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"kind"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">2</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"access"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">4</span><span style="--0:#D6DEEB;--1:#403F53"> }</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">                </span></span><span style="--0:#D6DEEB;--1:#403F53">]</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">            </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">        </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">},</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#7FDBCA;--1:#096E72">"store"</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">        </span><span style="--0:#7FDBCA;--1:#096E72">"&#x3C;store key>"</span><span style="--0:#D6DEEB;--1:#403F53">: {</span></div></div><div class="ec-line"><div class="code"><span class="indent">            </span><span style="--0:#7FDBCA;--1:#096E72">"MyLib"</span><span style="--0:#D6DEEB;--1:#403F53">: { </span><span style="--0:#7FDBCA;--1:#096E72">"mvid"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">6f9619ff-8b86-d011-b42d-00c04fc964ff</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"version"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#F78C6C;--1:#AA0982">1</span><span style="--0:#D6DEEB;--1:#403F53">, </span><span style="--0:#7FDBCA;--1:#096E72">"data"</span><span style="--0:#D6DEEB;--1:#403F53">: { </span><span style="--0:#7FDBCA;--1:#096E72">"name"</span><span style="--0:#D6DEEB;--1:#403F53">: </span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#C789D6;--1:#7C5686">First</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53"> } }</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">        </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{    &#x22;schema&#x22;: 2,    &#x22;scans&#x22;: {        &#x22;<request key>&#x22;: {            &#x22;MyLib&#x22;: {                &#x22;mvid&#x22;: &#x22;6f9619ff-8b86-d011-b42d-00c04fc964ff&#x22;,                &#x22;types&#x22;: [                    { &#x22;name&#x22;: &#x22;MyLib.FirstPlugin&#x22;, &#x22;fullyQualifiedName&#x22;: &#x22;global::MyLib.FirstPlugin&#x22;, &#x22;kind&#x22;: 2, &#x22;access&#x22;: 6, &#x22;accessible&#x22;: true },                    { &#x22;name&#x22;: &#x22;MyLib.Outer+NestedPlugin&#x22;, &#x22;fullyQualifiedName&#x22;: &#x22;global::MyLib.Outer.NestedPlugin&#x22;, &#x22;kind&#x22;: 2, &#x22;access&#x22;: 4 }                ]            }        }    },    &#x22;store&#x22;: {        &#x22;<store key>&#x22;: {            &#x22;MyLib&#x22;: { &#x22;mvid&#x22;: &#x22;6f9619ff-8b86-d011-b42d-00c04fc964ff&#x22;, &#x22;version&#x22;: 1, &#x22;data&#x22;: { &#x22;name&#x22;: &#x22;First&#x22; } }        }    }}"><div></div></button></div></figure></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody><tr><td><code dir="auto">schema</code></td><td>The file format version. A file with any other version is ignored and rebuilt.</td></tr><tr><td><code dir="auto">scans</code></td><td>The types each request matched in each referenced assembly: request key, then assembly metadata name.</td></tr><tr><td><code dir="auto">scans.&#x3C;key>.&#x3C;assembly>.mvid</code></td><td>The module version id of the assembly when the entry was written.</td></tr><tr><td><code dir="auto">scans.&#x3C;key>.&#x3C;assembly>.types[]</code></td><td>The matched types: <code dir="auto">name</code> (full metadata name), <code dir="auto">fullyQualifiedName</code> (the C# name, <code dir="auto">global::</code>-qualified; an entry without it is a miss), <code dir="auto">kind</code> (Roslyn <code dir="auto">TypeKind</code>), <code dir="auto">access</code> (Roslyn <code dir="auto">Accessibility</code>), <code dir="auto">accessible</code> (whether the consuming compilation can reference it), <code dir="auto">arity</code>, and <code dir="auto">assembly</code> when it differs from the entry’s assembly.</td></tr><tr><td><code dir="auto">store</code></td><td>The values a generator stored with <code dir="auto">ScanCache.Set</code>: the generator’s key, then assembly metadata name.</td></tr><tr><td><code dir="auto">store.&#x3C;key>.&#x3C;assembly>.mvid</code>, <code dir="auto">version</code></td><td>The assembly’s MVID and the generator’s data version when the value was written.</td></tr><tr><td><code dir="auto">store.&#x3C;key>.&#x3C;assembly>.data</code></td><td>The value, serialized with the generator’s <code dir="auto">JsonTypeInfo&#x3C;T></code>.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">schema</code></td>
+<td>The file format version. A file with any other version is ignored and rebuilt.</td>
+</tr>
+<tr>
+<td><code dir="auto">scans</code></td>
+<td>The types each request matched in each referenced assembly: request key, then assembly metadata name.</td>
+</tr>
+<tr>
+<td><code dir="auto">scans.&#x3C;key>.&#x3C;assembly>.mvid</code></td>
+<td>The module version id of the assembly when the entry was written.</td>
+</tr>
+<tr>
+<td><code dir="auto">scans.&#x3C;key>.&#x3C;assembly>.types[]</code></td>
+<td>The matched types: <code dir="auto">name</code> (full metadata name), <code dir="auto">fullyQualifiedName</code> (the C# name, <code dir="auto">global::</code>-qualified; an entry without it is a miss), <code dir="auto">kind</code> (Roslyn <code dir="auto">TypeKind</code>), <code dir="auto">access</code> (Roslyn <code dir="auto">Accessibility</code>), <code dir="auto">accessible</code> (whether the consuming compilation can reference it), <code dir="auto">arity</code>, and <code dir="auto">assembly</code> when it differs from the entry’s assembly.</td>
+</tr>
+<tr>
+<td><code dir="auto">store</code></td>
+<td>The values a generator stored with <code dir="auto">ScanCache.Set</code>: the generator’s key, then assembly metadata name.</td>
+</tr>
+<tr>
+<td><code dir="auto">store.&#x3C;key>.&#x3C;assembly>.mvid</code>, <code dir="auto">version</code></td>
+<td>The assembly’s MVID and the generator’s data version when the value was written.</td>
+</tr>
+<tr>
+<td><code dir="auto">store.&#x3C;key>.&#x3C;assembly>.data</code></td>
+<td>The value, serialized with the generator’s <code dir="auto">JsonTypeInfo&#x3C;T></code>.</td>
+</tr>
+</tbody>
+</table>
 <p>Enums are written as numbers. Default values (<code dir="auto">false</code>, <code dir="auto">0</code>, <code dir="auto">null</code>) are left out. Keys are written in ordinal order, so the
 same entries always produce the same bytes.</p>
 <p>The request key is <code dir="auto">ScanRequest.CacheKey</code>: a SHA-256 hash, in base64url, of a canonical text form of the request. That form
 includes every assembly and type clause, and for each custom filter its class name and its <code dir="auto">CacheKey</code>. The key is stable
 across processes and builds, and changes whenever the request changes.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="when-an-entry-is-used">When an entry is used</h2><a class="sl-anchor-link" href="#when-an-entry-is-used"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “When an entry is used”</span></a></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Situation</th><th>Result</th></tr></thead><tbody><tr><td>The referenced assembly’s MVID matches the entry’s</td><td>The entry is used; the assembly isn’t walked.</td></tr><tr><td>The MVID differs (the assembly was rebuilt with different content)</td><td>The entry is ignored; the assembly is walked and the entry replaced.</td></tr><tr><td>The reference has no readable MVID (an IDE project reference)</td><td>Never cached on disk; always walked. In-memory reuse still applies.</td></tr><tr><td>The compilation’s own assembly</td><td>Never cached; always walked.</td></tr><tr><td>A typed-store value with a different data version</td><td>A miss.</td></tr><tr><td>A typed-store value that no longer deserializes into the generator’s type</td><td>A miss.</td></tr><tr><td>The file is missing, empty, corrupt or has another <code dir="auto">schema</code></td><td>Treated as empty; everything is rescanned and the file rewritten.</td></tr><tr><td>An entry wasn’t read or written during the run</td><td>Dropped when the file is saved, so entries for removed references and requests disappear.</td></tr><tr><td>The file can’t be written (locked, no permission)</td><td>Ignored; the next build rescans. The cache never fails a build.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The referenced assembly’s MVID matches the entry’s</td>
+<td>The entry is used; the assembly isn’t walked.</td>
+</tr>
+<tr>
+<td>The MVID differs (the assembly was rebuilt with different content)</td>
+<td>The entry is ignored; the assembly is walked and the entry replaced.</td>
+</tr>
+<tr>
+<td>The reference has no readable MVID (an IDE project reference)</td>
+<td>Never cached on disk; always walked. In-memory reuse still applies.</td>
+</tr>
+<tr>
+<td>The compilation’s own assembly</td>
+<td>Never cached; always walked.</td>
+</tr>
+<tr>
+<td>A typed-store value with a different data version</td>
+<td>A miss.</td>
+</tr>
+<tr>
+<td>A typed-store value that no longer deserializes into the generator’s type</td>
+<td>A miss.</td>
+</tr>
+<tr>
+<td>The file is missing, empty, corrupt or has another <code dir="auto">schema</code></td>
+<td>Treated as empty; everything is rescanned and the file rewritten.</td>
+</tr>
+<tr>
+<td>An entry wasn’t read or written during the run</td>
+<td>Dropped when the file is saved, so entries for removed references and requests disappear.</td>
+</tr>
+<tr>
+<td>The file can’t be written (locked, no permission)</td>
+<td>Ignored; the next build rescans. The cache never fails a build.</td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h2"><h2 id="in-memory">In memory</h2><a class="sl-anchor-link" href="#in-memory"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “In memory”</span></a></div>
 <p>The disk file only helps across builds. Within one process, such as the IDE while you type, <code dir="auto">context.Scan</code> also remembers each
 referenced assembly’s results for as long as the compiler keeps the same metadata reference object. An edit to the project’s

@@ -66,27 +66,27 @@
 <p><strong>Constructors:</strong></p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="csharp"><code><div class="ec-line"><div class="code"><span style="--0:#919F9F;--1:#5D6376">// Register against explicit service types with a required lifetime</span></div></div><div class="ec-line"><div class="code"><span style="--0:#82AAFF;--1:#3B61B0">ServiceRegistrationAttribute</span><span style="--0:#D6DEEB;--1:#403F53">(ServiceLifetime lifetime, params </span><span style="--0:#FAF39F;--1:#111111">Type</span><span style="--0:#D6DEEB;--1:#403F53">[] serviceTypes)</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="// Register against explicit service types with a required lifetimeServiceRegistrationAttribute(ServiceLifetime lifetime, params Type[] serviceTypes)"><div></div></button></div></figure></div>
 <p><strong>Properties:</strong></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code dir="auto">ServiceTypes</code></td><td><code dir="auto">ImmutableArray&#x3C;Type></code></td><td>The service types to register against. Empty means register against all implemented interfaces (plus self).</td></tr><tr><td><code dir="auto">Lifetime</code></td><td><code dir="auto">ServiceLifetime</code></td><td>The DI lifetime. Always required.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">ServiceTypes</code></td>
+<td><code dir="auto">ImmutableArray&#x3C;Type></code></td>
+<td>The service types to register against. Empty means register against all implemented interfaces (plus self).</td>
+</tr>
+<tr>
+<td><code dir="auto">Lifetime</code></td>
+<td><code dir="auto">ServiceLifetime</code></td>
+<td>The DI lifetime. Always required.</td>
+</tr>
+</tbody>
+</table>
 <p><code dir="auto">AllowMultiple = true</code> means a single class can carry multiple <code dir="auto">[ServiceRegistration]</code> attributes to be registered against different service types or with different lifetimes simultaneously. The generic and non-generic forms can be mixed freely on the same class.</p>
 <p>When a class carries more than one attribute:</p>
 <ul>
@@ -108,22 +108,22 @@
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="csharp"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">[AttributeUsage(</span><span style="--0:#B2CCD6;--1:#3B61B0">AttributeTargets</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">Class</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">|</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#B2CCD6;--1:#3B61B0">AttributeTargets</span><span style="--0:#C792EA;--1:#8844AE">.</span><span style="--0:#FAF39F;--1:#111111">Interface</span><span style="--0:#D6DEEB;--1:#403F53">)]</span></div></div><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">public</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">class</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#FFCB8B;--1:#3B61B0">RegistrationLifetimeAttribute</span><span style="--0:#D6DEEB;--1:#403F53"> : Attribute</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="[AttributeUsage(AttributeTargets.Class | AttributeTargets.Interface)]public class RegistrationLifetimeAttribute : Attribute"><div></div></button></div></figure></div>
 <p>Overrides the DI lifetime for a type independently of <code dir="auto">[ServiceRegistration]</code>. Useful when you want to set a single lifetime on a base class or interface and have it apply across all registrations of that type.</p>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="csharp"><code><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">public</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">RegistrationLifetimeAttribute</span><span style="--0:#D6DEEB;--1:#403F53">(ServiceLifetime lifetime)</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="public RegistrationLifetimeAttribute(ServiceLifetime lifetime)"><div></div></button></div></figure></div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Property</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td><code dir="auto">Lifetime</code></td><td><code dir="auto">ServiceLifetime</code></td><td>The overriding lifetime.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">Lifetime</code></td>
+<td><code dir="auto">ServiceLifetime</code></td>
+<td>The overriding lifetime.</td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h2"><h2 id="addspecularserviceregistrations"><code dir="auto">AddSpecularServiceRegistrations</code></h2><a class="sl-anchor-link" href="#addspecularserviceregistrations"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “AddSpecularServiceRegistrations”</span></a></div>
 <div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="csharp"><code><div class="ec-line"><div class="code"><span style="--0:#C792EA;--1:#8844AE">public</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#C792EA;--1:#8844AE">static</span><span style="--0:#D6DEEB;--1:#403F53"> IServiceCollection </span><span style="--0:#82AAFF;--1:#3B61B0">AddSpecularServiceRegistrations</span><span style="--0:#D6DEEB;--1:#403F53">(</span></div></div><div class="ec-line"><div class="code"><span class="indent">    </span><span style="--0:#C792EA;--1:#8844AE">this</span><span style="--0:#D6DEEB;--1:#403F53"> IServiceCollection services,</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#D6DEEB;--1:#403F53">    </span></span><span style="--0:#D6DEEB;--1:#403F53">ISpecularProvider provider</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">)</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="public static IServiceCollection AddSpecularServiceRegistrations(    this IServiceCollection services,    ISpecularProvider provider)"><div></div></button></div></figure></div>
 <p>Extension method on <code dir="auto">IServiceCollection</code> that uses <code dir="auto">provider.Scan()</code> to find all classes decorated with any <code dir="auto">[ServiceRegistration]</code> variant and adds them to the container. The scan itself is resolved at build time; this call at startup simply replays the pre-built registrations.</p>

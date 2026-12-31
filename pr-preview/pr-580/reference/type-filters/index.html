@@ -63,52 +63,52 @@
 <div class="sl-heading-wrapper level-h2"><h2 id="assembly-selectors">Assembly Selectors</h2><a class="sl-anchor-link" href="#assembly-selectors"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Assembly Selectors”</span></a></div>
 <div class="sl-heading-wrapper level-h3"><h3 id="ireflectionassemblyselector"><code dir="auto">IReflectionAssemblySelector</code></h3><a class="sl-anchor-link" href="#ireflectionassemblyselector"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “IReflectionAssemblySelector”</span></a></div>
 <p>Used with <code dir="auto">ISpecularProvider.GetAssemblies</code> and <code dir="auto">ISpecularProvider.GetTypes</code>. Returns an <code dir="auto">IReflectionTypeSelector</code> to continue the chain.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code dir="auto">EntryAssembly()</code></td><td>Scans the calling assembly.</td></tr><tr><td><code dir="auto">FromAssemblies()</code></td><td>Scans all metadata assemblies in the compilation.</td></tr><tr><td><code dir="auto">FromAssemblyOf&#x3C;T>()</code></td><td>Scans the assembly that contains <code dir="auto">T</code>.</td></tr><tr><td><code dir="auto">FromAssemblyOf(Type)</code></td><td>Non-generic overload of the above.</td></tr><tr><td><code dir="auto">DependenciesFromAssemblyOf&#x3C;T>()</code></td><td>Scans the assemblies that reference the assembly containing <code dir="auto">T</code>.</td></tr><tr><td><code dir="auto">DependenciesFromAssemblyOf(Type)</code></td><td>Non-generic overload of the above.</td></tr><tr><td><code dir="auto">NotFromAssemblyOf&#x3C;T>()</code></td><td>Excludes the assembly containing <code dir="auto">T</code> from the scan.</td></tr><tr><td><code dir="auto">NotFromAssemblyOf(Type)</code></td><td>Non-generic overload of the above.</td></tr><tr><td><code dir="auto">IncludeSystemAssemblies()</code></td><td>Also includes .NET framework / BCL assemblies (excluded by default).</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">EntryAssembly()</code></td>
+<td>Scans the calling assembly.</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblies()</code></td>
+<td>Scans all metadata assemblies in the compilation.</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblyOf&#x3C;T>()</code></td>
+<td>Scans the assembly that contains <code dir="auto">T</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">FromAssemblyOf(Type)</code></td>
+<td>Non-generic overload of the above.</td>
+</tr>
+<tr>
+<td><code dir="auto">DependenciesFromAssemblyOf&#x3C;T>()</code></td>
+<td>Scans the assemblies that reference the assembly containing <code dir="auto">T</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">DependenciesFromAssemblyOf(Type)</code></td>
+<td>Non-generic overload of the above.</td>
+</tr>
+<tr>
+<td><code dir="auto">NotFromAssemblyOf&#x3C;T>()</code></td>
+<td>Excludes the assembly containing <code dir="auto">T</code> from the scan.</td>
+</tr>
+<tr>
+<td><code dir="auto">NotFromAssemblyOf(Type)</code></td>
+<td>Non-generic overload of the above.</td>
+</tr>
+<tr>
+<td><code dir="auto">IncludeSystemAssemblies()</code></td>
+<td>Also includes .NET framework / BCL assemblies (excluded by default).</td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h3"><h3 id="combining-assembly-selections">Combining assembly selections</h3><a class="sl-anchor-link" href="#combining-assembly-selections"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Combining assembly selections”</span></a></div>
 <p>Assembly selections can be chained. They combine like this:</p>
 <ul>
@@ -127,136 +127,136 @@ skipped unless you call <code dir="auto">IncludeSystemAssemblies()</code>.</li>
 <div class="sl-heading-wrapper level-h2"><h2 id="type-selectors">Type Selectors</h2><a class="sl-anchor-link" href="#type-selectors"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Type Selectors”</span></a></div>
 <div class="sl-heading-wrapper level-h3"><h3 id="ireflectiontypeselector"><code dir="auto">IReflectionTypeSelector</code></h3><a class="sl-anchor-link" href="#ireflectiontypeselector"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “IReflectionTypeSelector”</span></a></div>
 <p>Extends <code dir="auto">IReflectionAssemblySelector</code>. Provides methods to retrieve <code dir="auto">IEnumerable&#x3C;Type></code> directly.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code dir="auto">GetTypes()</code></td><td>Returns all types in the selected assemblies.</td></tr><tr><td><code dir="auto">GetTypes(bool publicOnly)</code></td><td>Limits results to public types when <code dir="auto">true</code>.</td></tr><tr><td><code dir="auto">GetTypes(Action&#x3C;ITypeFilter>)</code></td><td>Applies a filter predicate (public non-abstract classes only).</td></tr><tr><td><code dir="auto">GetTypes(bool publicOnly, Action&#x3C;ITypeFilter>)</code></td><td>Combines public-only and filter predicate.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">GetTypes()</code></td>
+<td>Returns all types in the selected assemblies.</td>
+</tr>
+<tr>
+<td><code dir="auto">GetTypes(bool publicOnly)</code></td>
+<td>Limits results to public types when <code dir="auto">true</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">GetTypes(Action&#x3C;ITypeFilter>)</code></td>
+<td>Applies a filter predicate (public non-abstract classes only).</td>
+</tr>
+<tr>
+<td><code dir="auto">GetTypes(bool publicOnly, Action&#x3C;ITypeFilter>)</code></td>
+<td>Combines public-only and filter predicate.</td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h3"><h3 id="iservicedescriptortypeselector"><code dir="auto">IServiceDescriptorTypeSelector</code></h3><a class="sl-anchor-link" href="#iservicedescriptortypeselector"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “IServiceDescriptorTypeSelector”</span></a></div>
 <p>Extends <code dir="auto">IServiceDescriptorAssemblySelector</code>. Entry point for describing what to register in the DI container.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code dir="auto">AddClasses()</code></td><td>Selects all public, non-abstract classes.</td></tr><tr><td><code dir="auto">AddClasses(bool publicOnly)</code></td><td>Controls whether non-public classes are included.</td></tr><tr><td><code dir="auto">AddClasses(Action&#x3C;ITypeFilter>)</code></td><td>Selects public, non-abstract classes matching the filter.</td></tr><tr><td><code dir="auto">AddClasses(Action&#x3C;ITypeFilter>, bool publicOnly)</code></td><td>Filter plus public-only control.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">AddClasses()</code></td>
+<td>Selects all public, non-abstract classes.</td>
+</tr>
+<tr>
+<td><code dir="auto">AddClasses(bool publicOnly)</code></td>
+<td>Controls whether non-public classes are included.</td>
+</tr>
+<tr>
+<td><code dir="auto">AddClasses(Action&#x3C;ITypeFilter>)</code></td>
+<td>Selects public, non-abstract classes matching the filter.</td>
+</tr>
+<tr>
+<td><code dir="auto">AddClasses(Action&#x3C;ITypeFilter>, bool publicOnly)</code></td>
+<td>Filter plus public-only control.</td>
+</tr>
+</tbody>
+</table>
 <p>Returns <code dir="auto">IServiceTypeSelector</code> to continue the chain with a service-type strategy.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="service-type-strategies">Service Type Strategies</h2><a class="sl-anchor-link" href="#service-type-strategies"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Service Type Strategies”</span></a></div>
 <div class="sl-heading-wrapper level-h3"><h3 id="iservicetypeselector"><code dir="auto">IServiceTypeSelector</code></h3><a class="sl-anchor-link" href="#iservicetypeselector"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “IServiceTypeSelector”</span></a></div>
 <p>Specifies how each matched type is registered against service types.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code dir="auto">AsSelf()</code></td><td>Registers each class as its own concrete type.</td></tr><tr><td><code dir="auto">As&#x3C;T>()</code></td><td>Registers each class as <code dir="auto">T</code>.</td></tr><tr><td><code dir="auto">As(Type)</code></td><td>Non-generic overload of <code dir="auto">As</code>.</td></tr><tr><td><code dir="auto">AsImplementedInterfaces()</code></td><td>Registers each class as every interface it implements.</td></tr><tr><td><code dir="auto">AsImplementedInterfaces(Action&#x3C;ITypeFilter>)</code></td><td>Same, filtered to specific interfaces.</td></tr><tr><td><code dir="auto">AsSelfWithInterfaces()</code></td><td>Registers as self <strong>and</strong> as every implemented interface; the interface registrations return the same singleton instance.</td></tr><tr><td><code dir="auto">AsSelfWithInterfaces(Action&#x3C;ITypeFilter>)</code></td><td>Same, filtered to specific interfaces.</td></tr><tr><td><code dir="auto">AsMatchingInterface()</code></td><td>Registers each class as the interface whose name matches <code dir="auto">I{ClassName}</code>.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">AsSelf()</code></td>
+<td>Registers each class as its own concrete type.</td>
+</tr>
+<tr>
+<td><code dir="auto">As&#x3C;T>()</code></td>
+<td>Registers each class as <code dir="auto">T</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">As(Type)</code></td>
+<td>Non-generic overload of <code dir="auto">As</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">AsImplementedInterfaces()</code></td>
+<td>Registers each class as every interface it implements.</td>
+</tr>
+<tr>
+<td><code dir="auto">AsImplementedInterfaces(Action&#x3C;ITypeFilter>)</code></td>
+<td>Same, filtered to specific interfaces.</td>
+</tr>
+<tr>
+<td><code dir="auto">AsSelfWithInterfaces()</code></td>
+<td>Registers as self <strong>and</strong> as every implemented interface; the interface registrations return the same singleton instance.</td>
+</tr>
+<tr>
+<td><code dir="auto">AsSelfWithInterfaces(Action&#x3C;ITypeFilter>)</code></td>
+<td>Same, filtered to specific interfaces.</td>
+</tr>
+<tr>
+<td><code dir="auto">AsMatchingInterface()</code></td>
+<td>Registers each class as the interface whose name matches <code dir="auto">I{ClassName}</code>.</td>
+</tr>
+</tbody>
+</table>
 <p>Returns <code dir="auto">IServiceLifetimeSelector</code> to complete the chain.</p>
 <div class="sl-heading-wrapper level-h2"><h2 id="lifetime-selector">Lifetime Selector</h2><a class="sl-anchor-link" href="#lifetime-selector"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Lifetime Selector”</span></a></div>
 <div class="sl-heading-wrapper level-h3"><h3 id="iservicelifetimeselector"><code dir="auto">IServiceLifetimeSelector</code></h3><a class="sl-anchor-link" href="#iservicelifetimeselector"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “IServiceLifetimeSelector”</span></a></div>
 <p>Extends <code dir="auto">IServiceTypeSelector</code>. Specifies the DI service lifetime.</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code dir="auto">WithSingletonLifetime()</code></td><td>Registers with <code dir="auto">ServiceLifetime.Singleton</code>.</td></tr><tr><td><code dir="auto">WithScopedLifetime()</code></td><td>Registers with <code dir="auto">ServiceLifetime.Scoped</code>.</td></tr><tr><td><code dir="auto">WithTransientLifetime()</code></td><td>Registers with <code dir="auto">ServiceLifetime.Transient</code>.</td></tr><tr><td><code dir="auto">WithLifetime(ServiceLifetime)</code></td><td>Registers with an explicitly supplied lifetime.</td></tr></tbody></table>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">WithSingletonLifetime()</code></td>
+<td>Registers with <code dir="auto">ServiceLifetime.Singleton</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">WithScopedLifetime()</code></td>
+<td>Registers with <code dir="auto">ServiceLifetime.Scoped</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">WithTransientLifetime()</code></td>
+<td>Registers with <code dir="auto">ServiceLifetime.Transient</code>.</td>
+</tr>
+<tr>
+<td><code dir="auto">WithLifetime(ServiceLifetime)</code></td>
+<td>Registers with an explicitly supplied lifetime.</td>
+</tr>
+</tbody>
+</table>
 <div class="sl-heading-wrapper level-h2"><h2 id="per-type-filter-itypefilter">Per-Type Filter: <code dir="auto">ITypeFilter</code></h2><a class="sl-anchor-link" href="#per-type-filter-itypefilter"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Per-Type Filter: ITypeFilter”</span></a></div>
 <p><code dir="auto">ITypeFilter</code> is passed to the <code dir="auto">Action&#x3C;ITypeFilter></code> callbacks in <code dir="auto">AddClasses</code>, <code dir="auto">GetTypes</code>, <code dir="auto">AsImplementedInterfaces</code>, and similar methods. All methods return <code dir="auto">ITypeFilter</code> for chaining.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="assignability">Assignability</h3><a class="sl-anchor-link" href="#assignability"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="">Section titled “Assignability”</span></a></div>
