@@ -1,0 +1,4 @@
+# Read by ReportGenerator, which the pipeline runs in this folder.
+[ReportGenerator]
+	# JetBrains.Annotations is a source package: its attributes are compiled into each assembly, and nothing here ever runs them.
+	classfilter = "-JetBrains.Annotations.*"
